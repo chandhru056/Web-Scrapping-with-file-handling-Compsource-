@@ -1,0 +1,199 @@
+CIS000001	SurvivorQUA-R1580047614115805	QUAR1580	67.74	QUA-R1580	Quality Park Products	Survivor	Office Supplies	47614115805	Quality Park Products Tyvek Mailer, Side Seam, 10 x 13, White, 100/Box
+CIS000002	ApolloAPO-PP100C718575090226	APOPP100C	43.27	APO-PP100C	Apollo Audio Visual	Apollo	Technology Products	718575090226	Apollo Audio Visual Laser Copier Transparency Film, Letter, Clear, 100/Box
+CIS000003	AVERY-DENNISON7278211118072782111182	AVE11118	2.82	7278211118	Avery Commercial Products Division	AVERY-DENNISON	Office Supplies	72782111182	Avery® Commercial Products Division Style Edge Insertable Reference Dividers, Multicolor, 5-Tab, 8 1/2 x 5 1/2
+CIS000004	Business SourceBSN36667035255366670	BSN36667	36.52	BSN36667	Business Source	Business Source	Office Supplies	35255366670	Business Source® Clasp Envelopes,28 lb.,12"x15-1/2",100/BX,Brown Kraft
+CIS000005	QVSPA-1P37229334104	KV7013	3.06	PA-1P	QVS	QVS	Technology Products	37229334104	Qvs Single-Port Power Adaptor With On/Off Switch
+CIS000006	Verbatim99810023942998105	VER99810	25.27	99810	Verbatim Corporation	Verbatim	Technology Products	23942998105	Verbatim Classic USB 2.0 Flash Drive, 8 GB, Blue, 5/PK
+CIS000007	Quartet2303B034138200490	QRT2303B	50.88	2303B	Quartet Mfg	Quartet	Office Supplies	34138200490	Quartet® Mfg Cork Bulletin Board with Black Aluminum Frame, 36 x 24
+CIS000008	Smead68321086486683210	SMD68321	23.69	68321	Smead Manufacturing Co	Smead	Office Supplies	86486683210	Smead® Year 2021 End Tab Folder Labels, 1.5 x 0.75, Yellow/Black, 500 Labels/Roll
+CIS000009	Kind19987602652199820	KND19987	25.32	19987	Kind LLC	Kind	Food & Breakroom	602652199820	Kind Llc Fruit and Nut Bars, Dark Chocolate Almond & Coconut, 1.4 oz Bar, 12/Box
+CIS000010	Dial16626017000166261	DIA16626	23.63	16626	Dial Professional	Dial	Food & Breakroom	17000166261	Dial Dispenser, Fit, Touch-Free, Refillable, 1L Cap, Slate
+CIS000011	New England Coffee0040787780600407	GMT0040	18.07	0040	Keurig, Inc	New England Coffee	Food & Breakroom	787780600407	New England Coffee Hazelnut Crème K-Cup Pods, 24/Box
+CIS000012	Kleenex21606036000216066	KCC21606BX	1.88	21606	Kimberly Clark Professional	Kleenex	Janitorial Supplies	36000216066	Kleenex® White Facial Tissue, Pop-Up Box, 125 Sheet Box
+CIS000013	Maxell199621025215420009	MAX199621	6.14	199621	Maxell Corp Of America	Maxell	Technology Products	25215420009	Maxell Corp Of America B-13 Bass Earbuds with Microphone, Black, 52" Cord
+CIS000014	KingstonKVR32S22S8/8740617296099	7AB058	19.18	KVR32S22S8/8	Kingston	Kingston	Technology Products	740617296099	Kingston 8Gb 3200Mhz Ddr4 Non-Ecc Cl22 Sodimm 1Rx8
+CIS000015	Dymon0782040764769078202	ITW07820	106.52	07820	ITW PRO BRANDS	Dymon	Janitorial Supplies	40764769078202	Graffiti & Spray Paint Remover, 12 Cans per Carton, 20-oz. Aerosol Can 
+CIS000016	Tork12120110073286613940	TRK121201	93.77	121201	Essity - Tork	Tork	Janitorial Supplies	10073286613940	Tork® Advanced Center-Pull Paper Hand Towel, 6 - 600 count Sheet Rolls per Carton
+CIS000017	KingstonSKC3000S/512G740617324402	9VM786	65.01	SKC3000S/512G	Kingston	Kingston	Technology Products	740617324402	Kingston 512G Kc3000 Pcie 4.0 Nvme M.2 Ssd
+CIS000018	Avery74769072782747695	AVE74769	4.01	74769	Avery Commercial Products Division	Avery	Office Supplies	72782747695	Avery® Ultra Tabs Repositionable Tabs, 2.5 x 1, Pastel:Blue, Pink, Purple, Green, 24/Pk
+CIS000019	Kleenex017010036000017014	579321_BX	6	01701	Kimberly Clark Professional	Kleenex	Medical Supplies	36000017014	Kleenex® Guest Towel Pop Up Box, Paper, White, 120/Box
+CIS000020	Café Escapes6802099555068023	GMT6802	23.13	6802	Keurig, Inc	Café Escapes	Food & Breakroom	99555068023	Café Escapes Dark Chocolate Hot Cocoa K-Cups, 24/Box
+CIS000021	Lil' Drugstore71622792554716222	LIL71622	73.25	71622	Lil Drugstore Products	Lil' Drugstore	Medical Supplies	792554716222	Lil' Drugstore Single-Dose Medicine Dispenser, 105-Pieces, Plastic Case, Yellow
+CIS000022	E-Z Fill7576        729661112135	IMP7576	22.51	7576        	Impact Products	E-Z Fill	Janitorial Supplies	729661112135	Impact E-Z Fill, Empty 5 Gallon Container, Each
+CIS000023	Caribou Coffee00871060798493087104	CCF008710	45.66	008710	Caribou Coffee Company	Caribou Coffee	Food & Breakroom	60798493087104	Caribou Coffee Caribou Blend Ground Coffee, 18 - 2.5-oz. Packs per Carton
+CIS000024	Nudell10570042122105706	NUD10570	3.82	10570	Nu-Dell Manufacturing	Nudell	Office Furniture	42122105706	Nu-Dell Manufacturing EZ Mount Document Frame, Plastic, 8 1/2 x 11, Black
+CIS000025	3MPF220W1B051128787144	MMMPF220W1B	118.34	PF220W1B	3M Corporation	3M	Technology Products	51128787144	3M Corporation Blackout Frameless Privacy Filter for 22" Widescreen LCD Monitor, 16:10
+CIS000026	Avery22835072782228354	AVE22835	17.42	22835	Avery Commercial Products Division	Avery	Office Supplies	72782228354	Avery® Durable Water-Resistant Wraparound Labels, 3 1/4 x 7 3/4, 2/Sheet, 8 Sheets/PK
+CIS000027	Boardwalk501BL10749507982507	BWK501BL	107.03	501BL	Boardwalk Paper	Boardwalk	Janitorial Supplies	10749507982507	Boardwalk® Super Loop Wet Mop Heads, Cotton/Synthetic, Small Size, Blue
+CIS000028	Tops90222025932902222	TOP90222	5.78	90222	Tops Business Forms	Tops	Office Supplies	25932902222	Tops® FocusNotes Steno Book, 6 x 9, White, 80 Sheets
+CIS000029	Scott5403810036000540380	KCC54038	56.44	54038	Kimberly Clark Professional	Scott	Janitorial Supplies	10036000540380	Scott® Essential 100% Recycled Fiber Hard Roll Towel, 6 - 700-ft. Rolls per Carton
+CIS000030	Barista Prima Coffeehouse6613099555066135	GMT6613	17.39	6613	Keurig, Inc	Barista Prima Coffeehouse	Food Service Supplies	99555066135	Barista Prima Coffeehouse Colombia K-Cups Coffee Pack, 24/Box
+CIS000031	Tork40121510073286643947	TRK401215	96.17	401215	Essity - Tork	Tork	Janitorial Supplies	10073286643947	Tork® Premium Antibacterial Foam Soap, Unscented, 1 L, 6/Carton
+CIS000032	Cascades Tissue GroupH11510067220651150	CSDH115	24.58	H115	Cascades PRO	Cascades Tissue Group	Janitorial Supplies	10067220651150	Cascades® Pro Select Single Folded Paper Hand Towels, Brown, 16 - 250 count Towel Packs per Carton
+CIS000033	Kimberly-Clark21270036000212709	KCC21270BX	2.09	21270	Kimberly Clark Professional	Kimberly-Clark	Janitorial Supplies	36000212709	Kleenex® Facial Tissues Pop Up Box, White, 95 Tissues per Box, 1 Box
+CIS000034	Green Mountain Coffee516110099555051619	GMT5161	101.28	5161	Green Mountain Coffee Roasters	Green Mountain Coffee	Food & Breakroom	10099555051619	Green Mountain Coffee Roasters Vermont Country Blend Decaf Coffee Fraction Packs, 2.2oz, 50/Carton
+CIS000035	Kimberly-Clark Professional83630036000836301	KCC83630	14.59	83630	Kimberly Clark Professional	Kimberly-Clark Professional	Janitorial Supplies	36000836301	Wypall® Microfiber Cloth, Green, 6 Cloths per Pack
+CIS000036	Dunkin Donuts7596611247375969	GMT7596	23.35	7596	Keurig, Inc	Dunkin Donuts	Food & Breakroom	611247375969	Dunkin Donuts K-Cup Pods, Pumpkin Spice, 24/Box
+CIS000037	Avery61503072782615031	AVE61503	64.59	61503	Avery Commercial Products Division	Avery	Food Service Supplies	72782615031	Avery® Surface Safe ID Labels, Inkjet/Laser, 2 x 3 1/2, White, 10/Sheet, 25 Sheets/PK
+CIS000038	Verbatim70240023942702405	VER70240	18.67	70240	Verbatim Corporation	Verbatim	Technology Products	23942702405	Verbatim BLUETOOTH WIRELESS TABLET MULTI-TRAC BLUE LED MOUSE GARNET
+CIS000039	Cascades Tissue GroupW51110067220695116	CSDW511	112.09	W511	Cascades PRO	Cascades Tissue Group	Janitorial Supplies	10067220695116	Cascades® Pro Tuff-Job S500 High Performance Wipers, 10 - 176 Wiper Boxes
+CIS000040	Avery16740072782167400	AVE16740	3.51	16740	Avery Commercial Products Division	Avery	Office Supplies	72782167400	Avery® Commercial Products Division Clear View Plastic Dividers with Sheet Protector, Multicolor, 5-Tab, Letter
+CIS000041	New England Coffee02653000787780180039	NCF026530	46.8	026530	New England Coffee Company	New England Coffee	Food & Breakroom	787780180039	New England Coffee Coffee Portion Packs, Hazelnut Crème, 24 Packs (NCF026530)
+CIS000042	Cascades ProB14000067220611409	CSDB140	50.71	B140	Cascades PRO	Cascades Pro	Janitorial Supplies	67220611409	Cascades® Pro Select 2-Ply Jumbo Bath Tissue, 12 Rolls per Carton
+CIS000043	ArtisticART20005030615142055	AOPART20005	6.7	ART20005	Artistic LLC	Artistic	Office Supplies	30615142055	Artistic LLC Urban Collection Punched Metal Pencil Cup, 3 1/2 x 4 1/2, Black
+CIS000044	Peet's Coffee & Tea504915785357845268	PEE504915	50.42	504915	Peets	Peet's Coffee & Tea	Food & Breakroom	785357845268	Peets Coffee Portion Packs, House Blend, 2.5 oz Frack Pack, 18/Box
+CIS000045	Kind17930602652171901	KND17930	25.25	17930	Kind LLC	Kind	Food & Breakroom	602652171901	Kind Llc Nuts and Spices Bar, Maple Glazed Pecan and Sea Salt, 1.4 oz Bar, 12/Box
+CIS000046	Procter & Gamble2162000037000216209	PGC21620CT	41.87	21620	Procter & Gamble	Procter & Gamble	Janitorial Supplies	37000216209	Swiffer 360 Dusters Refill, Dust Lock Fiber, Yellow, 4 - 6ct Boxes per Carton
+CIS000047	Bigelow10348072310003484	BTC10348	5.84	10348	Bigelow Tea Co	Bigelow	Food & Breakroom	72310003484	Bigelow Tea Co Earl Grey Black Tea, 28/Box
+CIS000048	Kleenguard14481036000144819	KCC14481	5.44	14481	Kimberly Clark Professional	Kleenguard	Industrial & Safety	36000144819	KleenGuard® Nemesis Safety Glasses, Black Frame, Blue Mirror Lens
+CIS000049	Kimberly-Clark Professional22609036000226096	412-22609	5.96	22609	Kimberly Clark Professional	Kimberly-Clark Professional	Industrial & Safety	36000226096	V30 Nemesis Safety Eyewear, Smoke Lens, Anti-Fog/Anti-Scratch, Camouflage Frame, 1 PR
+CIS000050	KossVC2021299113936	T37728	7.58	VC20	Koss	Koss	Technology Products	21299113936	Koss® VC20 In-Line Volume Controler for Headphones, Each
+CIS000051	Morcon Inc400WY05486700149600	MOR400WY	47.21	400WY	Morcon	Morcon Inc	Janitorial Supplies	5486700149600	Morcon Tissue Morsoft Controlled Towels, Y-Notch, 8" x 800 ft, White, 6/Carton
+CIS000052	Avery11293072782112936	AVE11293	6.33	11293	Avery Commercial Products Division	Avery	Office Supplies	72782112936	Avery® Commercial Products Division Style Edge Insertable Dividers with Pocket, Multicolor, 8-Tab, 11 1/4 x 9 1/4
+CIS000053	Wypall05930036000059304	412-05930	113.52	05930	Kimberly Clark Professional	Wypall	Janitorial Supplies	36000059304	Wypall® X80 Towels, Pop-Up Box, Red Hot, 80 per box, 5 CA
+CIS000054	KLEENGUARD40226036000402261	KCC40226	46.98	40226	Kimberly Clark Professional	KLEENGUARD	Industrial & Safety	36000402261	KleenGuard® G40 Nitrile Coated Gloves, Blue, Medium Size, 12 Pairs per Pack
+CIS000055	Ge3719010043168371909	GEL37190	62.34	37190	General Electric	Ge	Office Supplies	10043168371909	Ge 18" T8/T12, 15 W, T8 Tube, Daylight, 6/Carton
+CIS000056	Raid30569010046500777018	SJN305690	124.17	305690	SC Johnson	Raid	Janitorial Supplies	10046500777018	Raid® Concentrated Deep Reach Fogger, 1.5 oz Aerosol Can, 3/Pack, 12 Packs/Carton
+CIS000057	kimberly clark34155036000341553	KCC34155	2.81	34155	Kimberly Clark Professional	kimberly clark	Janitorial Supplies	36000341553	KimTech® Science Brand, KimWipes® Delicate Task Wipers, 286 Wipers, Box
+CIS000058	C-line33930038944339306	CLI33930	0.97	33930	C-Line Products Inc	C-line	Office Supplies	38944339306	C-Line® Products Inc Two-Pocket Heavyweight Poly Portfolio Folder w/3-Hole Punch, Letter, Assorted
+CIS000059	Wypall577610036000057765	KCC05776	64.19	5776	Kimberly Clark Professional	Wypall	Janitorial Supplies	10036000057765	Kimberly-Clark Wypall® L40 Quarterfold Wipers, 672 Wipers per Carton
+CIS000060	Green Mountain Coffee633510611247363352	GMT6335	101.92	6335	Green Mountain Coffee Roasters	Green Mountain Coffee	Food & Breakroom	10611247363352	Green Mountain Coffee Cinnamon Sugar Cookie Coffee Fraction Packs, 2.2 oz, 50/Carton
+CIS000061	Tully's Coffee6606099555066067	GMT6606	21.61	6606	Keurig, Inc	Tully's Coffee	Food & Breakroom	99555066067	Tully's Coffee Hawaiian Blend Coffee K-Cups, 24/Box
+CIS000062	Kleenex189010036000018902	KCC01890	45.93	1890	Kimberly Clark Professional	Kleenex	Janitorial Supplies	10036000018902	Kleenex® Multifold Towels, White, 16 - 150 count  Towel Packs per Carton
+CIS000063	Avery14433072782144333	AVE14433	15.5	14433	Avery Commercial Products Division	Avery	Office Supplies	72782144333	Avery® Big Tab Printable White Label Tab Dividers, 8-Tab, Letter, White, 4 Sets
+CIS000064	Dart12EL00041594201121	DCC12EL	64.91	12EL	Dart Container and Solo Cups	Dart	Food Service Restaurant Supplies	41594201121	Dart® Container Cappuccino Dome Sipper Lids, 12-oz., White
+CIS000065	Fellowes8707002043859742042	FEL8707002	74.68	8707002	Fellowes Manufacturing Co.	Fellowes	Janitorial Supplies	43859742042	Fellowes® Anti-Fatigue Wellness Mat, Rectangular; Beveled Edges, 36" x 24", Black
+CIS000066	Quality Park24519085227245199	QUA24519	62.72	24519	Quality Park Products	Quality Park	Office Supplies	85227245199	Quality Park™ Redi-Seal Envelope, Security, #9, Double Window, Contemporary, White, 250/Box
+CIS000067	Dubble Bubble16403059642364032	TOO16403	21.52	16403	Office Snax	Dubble Bubble	Food & Breakroom	59642364032	Office Snax Bubble Gum, Original Pink, 300/Tub
+CIS000068	Uni-ball33951030246339510	UBC33951	15.25	33951	Uni-Ball	Uni-ball	Office Supplies	30246339510	Uni-ball Signo 207 Retractable Gel Pen, 0.7mm, Blue Ink, Smoke/Black/Blue Barrel, Dozen
+CIS000069	Scotch BrandLS851-10G021200514791	MMMLS85110G	6.36	LS851-10G	3M Corporation	Scotch Brand	Office Supplies	21200514791	Scotch® Self-Sealing Laminating Pouches, 9 mil, Business Card Size, 10 Pouches
+CIS000070	impact9346729661129089	IMP9346	21.6	9346	Impact Products	impact	Janitorial Supplies	729661129089	Impact ClearVu Soap Dispenser, 46oz Capacity, White, Each
+CIS000071	Kimtech607010036000060703	KCC06070	134.13	6070	Kimberly Clark Professional	Kimtech	Janitorial Supplies	10036000060703	Kimberly Clark Professional W4 Presaturated Wipers, Multifold, 9 x 11, White, 40/Pack, 10/Carton
+CIS000072	Pilot77290072838772909	PIL77290PK	3.28	77290	Pilot Corp Of America	Pilot	Office Supplies	72838772909	Refill for Pilot G2 Gel Ink Pens, Bold Point, Blue Ink, 2/Pack
+CIS000073	Kimberly-Clark91371036000913712	KCC91371EA	15.98	91371	Kimberly Clark Professional	Kimberly-Clark	Janitorial Supplies	36000913712	Wypall® Hand Cleaning Wipes, 75 Wipes per Bucket
+CIS000074	Smead87726086486877268	SMD87726	47.66	87726	Smead Manufacturing Co	Smead	Office Supplies	86486877268	Smead® Poly Two-Pocket Folder With Fasteners, 8-1/2 x 11, Blue, 25/Box
+CIS000075	C-Line43969038944439693	43969	12.74	43969	C-Line Products Inc	C-Line	Industrial & Safety	38944439693	C-Line® Shop Ticket Holders, Red, Stitched, both sides clear, 6 X 9, 25/BX, 43969
+CIS000076	Numi10240680692102406	NUM10240	6.62	10240	Numi	Numi	Food & Breakroom	680692102406	Numi Organic Teas and Teasans, 1.58oz, White Orange Spice, 16/Box
+CIS000077	Dial15020023400150205	DIA15020	6.32	15020	Henkel	Dial	Janitorial Supplies	23400150205	Dial Soft Scrub Total All Purpose Cleanser - 36 fl oz (1.1 quart) - Lemon Scent - 1 Each
+CIS000078	Avery16130072782161309	AVE16130	6.43	16130	Avery Commercial Products Division	Avery	Office Supplies	72782161309	Avery® Big Tab Write and Erase Durable Plastic Dividers, 8-Tab, Letter, Assorted, 1 Set
+CIS000079	Kimberly Clark Professional09551036000095517	KCC09551	49.36	09551	Kimberly Clark Professional	Kimberly Clark Professional	Janitorial Supplies	36000095517	Kimberly Clark Dual JRT Jumbo Roll Toilet Paper Dispenser, Each
+CIS000080	Fellowes7714001043859637331	FEL7714001	67.79	7714001	Fellowes Manufacturing Co.	Fellowes	Office Supplies	43859637331	Fellowes Manufacturing Co. SmoothMove Basic Moving Boxes, 18l x 18w x 24h, Kraft, 15/Carton
+CIS000081	Wypall80595036000805956	KCC80596	53.82	80595	Kimberly Clark Professional	Wypall	Janitorial Supplies	36000805956	Wypall® Jumbo Roll Dispenser, Black, Each
+CIS000082	3m5544000048011554402	MMM55440	100.74	55440	3M Corporation	3m	Janitorial Supplies	48011554402	3M™ Easy Shine Applicator Kit, Reusable Pouches, 5/Carton
+CIS000083	KantekAH190750333801903	KTKAH190	25.45	AH190	Kantek Inc	Kantek	Janitorial Supplies	750333801903	Kantek Multifold Paper Towel Dispenser, 12.5 x 4.4 x 7, Clear
+CIS000084	Caribou Coffee6992611247376706	GMT6992	21.61	6992	Keurig, Inc	Caribou Coffee	Food & Breakroom	611247376706	Caribou Coffee Caribou Blend, Medium Roast K-Cups, 24 K-Cups per Box
+CIS000085	Bigelow Tea17704072310177048	BTC17704	7.49	17704	Bigelow Tea Co	Bigelow Tea	Food & Breakroom	72310177048	Bigelow steep Tea, Lemon Ginger, 1.6 oz Tea Bag, 20/Box
+CIS000086	Avery98206       071709982065	AVE98206	21.61	98206       	Avery Commercial Products Division	Avery	Office Supplies	71709982065	Avery Commercial Products Division Marks-A-Lot Permanent Marker, 36 Markers per Pack
+CIS000087	New England Coffee02648000787780190045	NCF026480	53.54	026480	New England Coffee Company	New England Coffee	Food & Breakroom	787780190045	New England Coffee Company Coffee Portion Packs, Eye Opener Blend, 2.5 oz Pack, 24/Box
+CIS000088	Tripp LiteP569-006037332160652	TRPP569006	7.4	P569-006	Tripplite	Tripp Lite	Technology Products	37332160652	Tripp Lite HDMI Cables, 6 ft, Black, HDMI 1.4 Male; HDMI 1.4 Male
+CIS000089	Uni-ball33950030246339503	UBC33950	15.93	33950	Uni-Ball	Uni-ball	Office Supplies	30246339503	Uni-ball Signo 207 Retractable Gel Pen, 0.7mm, Black Ink, Smoke/Black Barrel, Dozen
+CIS000090	Alera65603674785656037	ALE65603	110.79	65603	Alera	Alera	Office Furniture	674785656037	Alera® Banquet Folding Table, Rectangular, Radius Edge, 48 x 24 x 29, Platinum/Charcoal
+CIS000091	BoardwalkMS200010749507002878	BWKMS2000	94.72	MS2000	Boardwalk Paper	Boardwalk	Industrial & Safety	10749507002878	Boardwalk® Three-Ply General Use Face Mask, Blue, 50/Box, 40 Boxes/Carton
+CIS000092	At-a-glanceA1102038576365001	AAGA1102	23.86	A1102	At-A-Glance	At-a-glance	Office Supplies	38576365001	At-A-Glance® Vertical/Horizontal Erasable Wall Planner, 24 x 36, 2023
+CIS000093	CASCADES TISSUE GROUPN05010067220670502	CSDN050	94.09	N050	Cascades PRO	CASCADES TISSUE GROUP	Janitorial Supplies	10067220670502	Cascades® Pro Select Dinner Napkins, 1-Ply, White, 12 - 250ct Pack per Carton
+CIS000094	Iconex5910450089243591044	ICX90771006	99.91	59104	Iconex LLC	Iconex	Office Supplies	50089243591044	Iconex® Digital Carbonless Paper, 2-Part, 8.5 x 11, White/Canary, 1, 250/Carton
+CIS000095	Pendaflex40523078787405233	PFX40523	13.43	40523	Tops Business Forms	Pendaflex	Office Supplies	78787405233	Tops Business Forms Pendaflex Glow File Folders, 1/3 Cut Top Tab, Letter, Assorted Colors, 24/Box
+CIS000096	ArtisticART20009030615142093	AOPART20009	22.82	ART20009	Artistic LLC	Artistic	Office Supplies	30615142093	Artistic LLC Urban Collection Punched Metal File Sorter, Three Sections, 8 x 8 x 7 1/4, Black
+CIS000097	Lee61410084417614104	LEE61410	6.77	61410	Lee Products Company	Lee	Office Supplies	84417614104	Lee Products Company Tippi Micro-Gel Fingertip Grips, Assorted Sizes, 10/Pack
+CIS000098	Scott100010036000010005	KCC01000	129.72	1000	Kimberly Clark Professional	Scott	Janitorial Supplies	10036000010005	Scott High Capacity Hard Roll Towels, White, 12 - 1000' Rolls per Carton
+CIS000099	Avery60517072782605179	AVE60517	47.35	60517	Avery Commercial Products Division	Avery	Janitorial Supplies	72782605179	Avery® UltraDuty GHS Chemical Labels, Laser, 1 x 2 1/2, White, 24/Sheet, 25 Sheets/PK
+CIS000100	BoardwalkPET2010749507978210	BWKPET20	112.53	PET20	Boardwalk Paper	Boardwalk	Food Service Restaurant Supplies	10749507978210	Boardwalk® Paper Clear Plastic Cold Cups, 20 oz, 1000/Carton
+CIS000101	Charles Leonard77106026487771066	LEO77106EA	0.36	77106	Charles Leonard Inc	Charles Leonard	Office Supplies	26487771066	Charles Leonard Inc Open Center Protractor, Plastic, 6" Ruler Edge, Clear
+CIS000102	C-Line62138038944621388	62138	44.68	62138	C-Line Products Inc	C-Line	Office Supplies	38944621388	C-Line® Deluxe Non-Glare Vinyl Project Folders, letter size, 11 x 8 1/2, 50/BX, 62138
+CIS000103	Café Escapes6801099555068016	GMT6801	23.43	6801	Keurig, Inc	Café Escapes	Food & Breakroom	99555068016	Café Escapes Milk Chocolate Hot Cocoa K-Cups, 24/Box
+CIS000104	Scotch195-6638060856413	MMM1956	25.69	195-6	3M Corporation	Scotch	Janitorial Supplies	638060856413	Scotch® Box Lock Shipping Packaging Tape, 1.5" Core, 1.88" x 22.2 yds, Clear, 6/Pack
+CIS000105	CascadesW63000067220696307	CSDW630	45.57	W630	Cascades PRO	Cascades	Janitorial Supplies	67220696307	Cascades® PRO Tuff-Job Spunlace Wipes, White, 250 Wipes per Carton
+CIS000106	Pledge31925010046500728072	SJN336297	59.14	319250	SC Johnson	Pledge	Janitorial Supplies	10046500728072	Pledge Lemon Scent Wet Wipes, Cloth, 7 x 10, White, 24/Pack, 12 Packs/Carton
+CIS000107	Kleenguard18629036000186291	KCC18629	14.21	18629	Kimberly Clark Professional	Kleenguard	Industrial & Safety	36000186291	Kimberly Clark V90 Series Face Shield, Blue Frame, Clear Lens, Each
+CIS000108	Sharpie15001A071641150010	SAN15001A	17.7	15001A	Newell Brands	Sharpie	Office Supplies	71641150010	Sharpie King Size Permanent Markers - Bold Marker Point - Chisel Marker Point Style - Black - Plastic Barrel - 12 / Dozen
+CIS000109	Avery11846072782118464	AVE11846	6.81	11846	Avery Commercial Products Division	Avery	Office Supplies	72782118464	Avery® Commercial Products Division Ready Index Table of Contents Dividers, Multicolor Tabs, 1-31, Letter
+CIS000110	Ampad20215078787202153	TOP20215	19.2	20215	Ampad/Div Of Amercn Pd/Ppr	Ampad	Office Supplies	78787202153	Ampad Legal Ruled Pad, 8 1/2 x 11, Canary, 50-Sheet Pads, 4 per Pack
+CIS000111	Verbatim70236023942702368	VER70236	14.41	70236	Verbatim Corporation	Verbatim	Technology Products	23942702368	Verbatim USB-C MINI OPTICAL TRAVEL MOUSE RED
+CIS000112	Numi10109680692101096	NUM10109	6.62	10109	Numi	Numi	Food & Breakroom	680692101096	Numi Organic Teas and Teasans, 1.27oz, Gunpowder Green, 18/Box
+CIS000113	Avery22565072782225650	AVE22565	17.69	22565	Avery Commercial Products Division	Avery	Office Supplies	72782225650	Avery® Laser/Inkjet Media Labels, Inkjet/Laser Printers, 2 x 2, White, 12 Labels/Sheet, 10 Sheets/Pack
+CIS000114	Café Escapes6812099555068122	GMT6812	19.48	6812	Keurig, Inc	Café Escapes	Food & Breakroom	99555068122	Café Escapes Café Vanilla K-Cups, 24/Box
+CIS000115	Wypall4704410036000470441	KCC47044	110.1	47044	Kimberly Clark Professional	Wypall	Janitorial Supplies	10036000470441	WypAll® L20 Towels, POP-UP Box, 4-Ply, 9 1/10 x 16 4/5, White, 88/Box, 10/Carton
+CIS000116	Sterno2061210076642206121	STE20612	109.85	20612	Sterno Group	Sterno	Food Service Supplies	10076642206121	Sterno® Ethanol 2 Hour Green Gel Chafing Fuel Can, 182.4g, 72/Carton
+CIS000117	Method01221817939012215	MTH01221	6.48	01221	Method Products Inc	Method	Janitorial Supplies	817939012215	Method® Products Inc Antibacterial Toilet Cleaner, Spearmint, 24 oz Bottle
+CIS000118	Smead67921086486679213	SMD67921	5.91	67921	Smead Manufacturing Co	Smead	Office Supplies	86486679213	Smead® Year 2021 End Tab Folder Labels, 1 x 0.5, Light Blue/White, 250 Labels/Pack
+CIS000119	Pilot31451072838314512	PIL31451	21.84	31451	Pilot Corp Of America	Pilot	Office Supplies	72838314512	Pilot Corp Of America FriXion Clicker Erasable Gel Ink Retractable Pen, Blue Ink, .7mm, Dozen
+CIS000120	Crystal Geyser Water Co2451400075140245147	CGW24514CT	26.82	24514	CG Roxane, LLC	Crystal Geyser Water Co	Food & Breakroom	75140245147	Crystal Geyser® Spring Water, 24 - 16.9-oz. Bottles per Carton
+CIS000121	Café Escapes6805099555068054	GMT6805	19.6	6805	Keurig, Inc	Café Escapes	Food & Breakroom	99555068054	Café Escapes Chai Latte K-Cups, 24/Box
+CIS000122	Innovera51506686024515067	IVR51506	1.79	51506	Innovera	Innovera	Technology Products	686024515067	Innovera Microfiber Cleaning Cloths, 6" x 7", Grey, 3/Pack
+CIS000123	Avery5816072782058166	AVE5816	13.69	5816	Avery Commercial Products Division	Avery	Office Supplies	72782058166	Avery® Shipping Labels with TrueBlock Technology, Laser Printers, 2.5 x 4, White, 8/Sheet, 25 Sheets/Pack
+CIS000124	Gen140110749507001710	GEN1401	55.59	1401	GEN	Gen	Food Service Supplies	10749507001710	Gen Cocktail Napkins, 1-Ply, 9w x 4.5d, Black, 4,000/Carton
+CIS000125	Celestial Seasonings14839099555147391	GMT14739	19.24	14839	Keurig, Inc	Celestial Seasonings	Food & Breakroom	99555147391	Celestial Seasonings Sleepytime Tea K-Cups, 24/Box
+CIS000126	Arrow Fastener224079055022145	091-224	3.27	224	Arrow Fastener Company Inc.	Arrow Fastener	Industrial & Safety	79055022145	02214 P22 STAPLES 1/4", 1 BOX
+CIS000127	3m2961250048011296123	MMM29612	85.71	29612	3M Corporation	3m	Janitorial Supplies	50048011296123	3m TB Quat Disinfectant Cleaner, 32 oz Bottle, 12/Carton
+CIS000128	super stacker40311091141403119	AVT40311	1.42	40311	Advantus	super stacker	Office Supplies	91141403119	Advantus Super Stacker Crayon Box, Clear, Each
+CIS000129	Krispy Kreme Doughnuts6110099555061109	GMT6110	17.38	6110	Keurig, Inc	Krispy Kreme Doughnuts	Food & Breakroom	99555061109	Krispy Kreme Doughnuts Classic Coffee K-Cups, Medium Roast, 24 K-Cups
+CIS000130	CascadesB04010067220610409	CSDB040	58.58	B040	Cascades PRO	Cascades	Janitorial Supplies	10067220610409	Cascades® Pro Select Standard Bathroom Tissue, 2-Ply, 96 Rolls per Carton
+CIS000131	Samsill81220050362812209	SAM81220	13.2	81220	Samsill Corporation	Samsill	Office Supplies	50362812209	Samsill Regal Leather Business Card Wallet, 25 Card Cap, 2 x 3 1/2 Cards, Black
+CIS000132	Avery79812077711798120	AVE79812	21.6	79812	Avery Commercial Products Division	Avery	Office Supplies	77711798120	Avery® Commercial Products Division Heavy-Duty View Binder w/Locking EZD Rings, 4" Cap, Chartreuse
+CIS000133	Dial1672200017000167220	DIA16722	52.02	16722	Dial Professional	Dial	Janitorial Supplies	17000167220	Dial FIT Basics Hypoallergenic Foaming Hand Wash Universal Touch Free Refill, Honeysuckle, 1 L Refill, 3/Carton
+CIS000134	Champion Sports601710858001189	CSI601	6.61	601	Champion Sports	Champion Sports	Office Supplies	710858001189	Champion Sport Sports Whistle, Medium Weight, Plastic, Black
+CIS000135	Seventh Generation13731732913137312	SEV13731PK	15.42	13731	Seventh Generation	Seventh Generation	Janitorial Supplies	732913137312	Seventh Generation® Kitchen Paper Towels, 6 - 140 count Sheet Rolls per Pack
+CIS000136	KantekPS610750333636109	KTKPS610	53.2	PS610	Kantek Inc	Kantek	Technology Products	750333636109	Kantek Inc Mobile Printer Stand, Two-Shelf, 20w x 13 1/4d x 14 1/8h, Black
+CIS000137	C-line92266038944922669	CLI92266	2.97	92266	C-Line Products Inc	C-line	Industrial & Safety	38944922669	C-Line® Self-Adhesive Name Badges, 3.5 x 2.25, Gold, 100/Box
+CIS000138	Numi10108680692101089	NUM10108	6.62	10108	Numi	Numi	Food & Breakroom	680692101089	Numi Organic Teas and Teasans, 1.27oz, Jasmine Green, 18/Box
+CIS000139	Dial Professional1902900017000190297	DIA19029	85.53	19029	Dial Professional	Dial Professional	Janitorial Supplies	17000190297	Dial Professional FIT Fragrance-Free Antimicrobial Touch Free Dispenser Refill Gel Hand Sanitizer, 1000 mL, 3/Carton
+CIS000140	Papernet41017110605651616012	SOD410171	63.07	410171	Sofidel America	Papernet	Janitorial Supplies	10605651616012	Papernet® Heavenly Soft Multifold Paper Hand Towels, White, 32 - 250 count Towel Packs per Carton
+CIS000141	Lee12010084417120100	LEE12010	5.63	12010	Lee Products Company	Lee	Office Supplies	84417120100	Lee Papercreme Fingertip Moistener, 1.05 oz, Coral, 3/Pack
+CIS000142	FriXion13285072838132857	PIL13285PK	18.65	13285	Pilot Corp Of America	FriXion	Office Supplies	72838132857	FriXion Pilot&reg; FriXion Clicker Ball Erasable Gel Pens, Fine Point, 0.7 mm, Assorted Barrel Colors, Assorted Ink Colors, Pack Of 8 Pens
+CIS000143	Planar997-9045-00810689004103	9K6442	120.08	997-9045-00	Planar	Planar	Technology Products	810689004103	Planar 24In Pll2450Mw Black Wide Led Lcd
+CIS000144	Uni-ball70135030246701355	UBC70135	21.71	70135	Uni-Ball	Uni-ball	Office Supplies	30246701355	Uni-ball Chroma Mechanical Pencil, 0.7 mm, HB (#2), Black Lead, Red Barrel, Dozen
+CIS000145	Smith Corona17657036652176565	SMC17657	13.25	17657	Smith Corona	Smith Corona	Technology Products	36652176565	Smith Corona 17657 Ribbon, Black
+CIS000146	3M3476450048011347641	MMM34764	57.17	34764	3M Corporation	3M	Janitorial Supplies	50048011347641	3M Corporation Heavy-Duty Bowl Cleaner, Liquid, 1 qt. Bottle
+CIS000147	Avery17295       077711172951	AVE17295	6.99	17295       	Avery Commercial Products Division	Avery	Office Supplies	77711172951	Avery® Commercial Products Division Avery® Ring Binder, 1 Each
+CIS000148	Bagcraft Papercon30053310072181005331	BGC300533	94.78	300533	Bagcraft	Bagcraft Papercon	Food Service Supplies	10072181005331	Sandwich and Hot Dog Foil Bags, 1,000 Bags per Carton
+CIS000149	Avery05289072782052898	AVE05289	7.04	05289	Avery Commercial Products Division	Avery	Office Supplies	72782052898	Avery® Commercial Products Division Postage Meter Labels for Personal Post Office E700, 1 25/32 x 6, White, 60/Pack
+CIS000150	Avery79814077711798144	AVE79814	21.6	79814	Avery Commercial Products Division	Avery	Office Supplies	77711798144	Avery® Commercial Products Division Heavy-Duty View Binder w/Locking EZD Rings, 4" Cap, Pacific Blue
+CIS000151	Keurig5572099555055726	GMT5572	54.88	5572	Keurig, Inc	Keurig	Food & Breakroom	99555055726	Keurig Water Filter Replacement Kit
+CIS000152	Kind27964602652279638	KND27964	21.3	27964	Kind LLC	Kind	Food & Breakroom	602652279638	Kind Minis, Dark Chocolate Nuts and Sea Salt/Caramel Almond and Sea Salt, 0.7 oz, 20/Pack
+CIS000153	DART16J1610041594200107	12500152	120.84	16J16	Dart Container and Solo Cups	DART	Food Service Restaurant Supplies	10041594200107	J Cup EPS Tall Cup, White, 16 oz, 1/CS/1000
+CIS000154	Verbatim70724023942707240	VER70724	19.24	70724	Verbatim Corporation	Verbatim	Technology Products	23942707240	Verbatim Wireless Keyboard/Mouse with 2.4Ghz wireless communication
+CIS000155	STARTECH.COMCBMZT10B65030890649	8GG405	16.89	CBMZT10B	Startech.com	STARTECH.COM	Technology Products	65030890649	STARTECH.COM 100Pk Plastic Cable Ties Nylon Self Locking Wire Zip Ties 10 Inch
+CIS000156	Avery11843072782118433	AVE11843	4.04	11843	Avery Commercial Products Division	Avery	Office Supplies	72782118433	Avery® Commercial Products Division Ready Index Table of Contents Dividers, Multicolor Tabs, 1-12, Letter
+CIS000157	Pilot26095072838260956	PIL26095	13.81	26095	Pilot Corp Of America	Pilot	Office Supplies	72838260956	Pilot Precise V5RT Retractable Roller Ball Pen, Fine, 0.5 mm, Assorted Ink, 7/PK
+CIS000158	Off!654458 10046500018357	SJN654458	73.98	654458 	SC Johnson	Off!	Janitorial Supplies	10046500018357	OFF! Insect Repellent Family Care, 12 - 6-oz. Spray Bottles per Carton
+CIS000159	Advantus37371091141373719	AVT37371	19.86	37371	Advantus	Advantus	Industrial & Safety	91141373719	Advantus Super Stacker Divided Storage Box, Clear w/Blue Tray/Handles, 10.3 x 14.25x 6.5
+CIS000160	C-Line45912038944459127	45912	18.65	45912	C-Line Products Inc	C-Line	Industrial & Safety	38944459127	C-Line® Shop Ticket Holders, Stitched, one side clear, 9 x 12, 25/BX, 45912
+CIS000161	Spill MagicSM12714958164836	FAOSM12	3.76	SM12	Acme United Corporation / Westcott	Spill Magic	Janitorial Supplies	714958164836	Spill Magic Sorbent, 12-oz. Bag, Each
+CIS000162	Kimberly Clark Professional09989036000099898	KCC09989	53.82	09989	Kimberly Clark Professional	Kimberly Clark Professional	Janitorial Supplies	36000099898	Kimberly Clark Roll Control Center Pull Towel Dispenser, Smoke/Gray
+CIS000163	Chinet8911210037700891123	HUH89112	105.69	89112	Huhtamaki	Chinet	Food Service Supplies	10037700891123	Chinet Plastic High Heat Vented Lid, Fits 16-32 oz, White, 50/Bag, 10/Bags Carton
+CIS000164	Green Mountain Coffee6792099555067927	GMT6792	17.53	6792	Keurig, Inc	Green Mountain Coffee	Food & Breakroom	99555067927	Green Mountain Hazelnut, Light Roast K-Cups, 24 K-Cups per Box
+CIS000165	Lubriderm4832300052800483231	PFI48323	133.32	48323	Johnson and Johnson	Lubriderm	Medical Supplies	52800483231	Johnson And Johnson Skin Therapy Hand and Body Lotion, 16 oz Pump Bottle, 12/Carton
+CIS000166	Verbatim70126023942701262	VER70126	2.37	70126	Verbatim Corporation	Verbatim	Technology Products	23942701262	Verbatim CD/DVD PAPER SLEEVES WITH CLEAR WINDOW 50PK
+CIS000167	The Original Donut Shop7428611247374283	GMT7428	19.53	7428	Keurig, Inc	The Original Donut Shop	Food & Breakroom	611247374283	The Original Donut Shop Peppermint Bark K-Cup Pods, 24/Box
+CIS000168	Spray Nine26805077174001119	ITW26805	101.14	26805	ITW PRO BRANDS	Spray Nine	Janitorial Supplies	77174001119	Spray Nine Heavy Duty Cleaner/Degreaser/Disinfectant, Citrus Scent, 5 gal Pail
+CIS000169	Kimberly-Clark Professional91592036000915921	KCC91592EA	23.4	91592	Kimberly Clark Professional	Kimberly-Clark Professional	Janitorial Supplies	36000915921	Kleenex® Foaming Hand Soap w/Moisturizers, Citrus Floral Scent, 1200 mL Refill, Each
+CIS000170	BrotherTN439BK012502646068	TN439BK	117.47	TN439BK	Brother Intl Corp - ME	Brother	Office Supplies	12502646068	Brother Ultra High Yield Black Toner Cartridge (9,000 Yield)
+CIS000171	Green Mountain Coffee Roasters553110099555055310	GMT5531	101.28	5531	Green Mountain Coffee Roasters	Green Mountain Coffee Roasters	Food & Breakroom	10099555055310	Green Mountain Coffee Roasters Colombian Supremo Decaf Coffee Fraction Packs, 2.2oz, 50/Carton
+CIS000172	Sharpie13601A071641136014	SAN13601A	13.58	13601A	Newell Brands	Sharpie	Office Supplies	71641136014	Sharpie Fine Point Industrial Marker - Fine Marker Point - Black - 12 / Dozen
+CIS000173	Fellowes5738201043859680290	FEL5738201	66.01	5738201	Fellowes Manufacturing Co.	Fellowes	Technology Products	43859680290	Fellowes® Spectra 95 Laminator, 9" x 5 Mil Maximum Document Thickness
+CIS000174	Bright Air900248814840011351	BRI900248	6.95	900248	BPG International, Inc	Bright Air	Janitorial Supplies	814840011351	Bright Air Zesty Lemon Super Odor Eliminator, 14 fl oz (0.4 quart), Lemon, Zesty Lemon, 60 Day, 1 Each, Odor Neutralizer, Long Lasting
+CIS000175	EPOS1000737840064405386	8ZN817	6.73	1000737	EPOS	EPOS	Technology Products	840064405386	EPOS Eh Dw 10 B Bendable Earhook For Sd & D 10 Series
+CIS000176	Sharpie44001071641440012	652-44001	52.59	44001	Newell Brands	Sharpie	Office Supplies	71641440012	Magnum Permanent Marker, Black, Jumbo, Chisel Tip,  1 Dozen
+CIS000177	Always9702000037000970200	PGC97020	23.85	97020	Procter & Gamble	Always	Medical Supplies	37000970200	Always Ultra Thin Pads with Wings, Size 2, Long, Super Absorbent, 32/Pack, 3 Packs/Carton
+CIS000178	First Aid OnlyG121092265071215	FAOG121	6.67	G121	First Aid Only Inc	First Aid Only	Medical Supplies	92265071215	First Aid Only Inc Fabric Bandages, 1" x 3", 50/Box
+CIS000179	Mrs. Meyer's651311808124111042	SJN651311EA	6.51	651311	SC Johnson	Mrs. Meyer's	Janitorial Supplies	808124111042	Mrs. Meyer's Clean Day Liquid Hand Soap, Lavender, 12.5-oz. Pump Bottle, Each
+CIS000180	Westcott15804073577158047	ACM15804	23.48	15804	Acme United Corporation / Westcott	Westcott	Office Supplies	73577158047	Acme United Corporation / Westcott Multi-Purpose Personal Trimmer, 10 Sheets, Plastic, 6.38 x 12
+CIS000181	Tripp LiteN062-012-KJ37332193551	6B7855	11.91	N062-012-KJ	Tripplite	Tripp Lite	Technology Products	37332193551	Tripplite 12Port Cat5E/6 Rj45 Usb Hdmi Patch Panel 1U Rackmount
+CIS000182	Avery72127077711721272	AVE72127	19.25	72127	Avery Commercial Products Division	Avery	Office Supplies	77711721272	Avery® Tabloid Heavy-Duty View Binder, 3" Capacity, 11 x 17, White
+CIS000183	Kind17850602652176500	KND17850	21.49	17850	Kind LLC	Kind	Food & Breakroom	602652176500	Kind Llc Nuts and Spices Bar, Madagascar Vanilla/Almond, 1.4 oz, 12/Box
+CIS000184	Pilot13447072838134479	PIL13447	25.99	13447	Pilot Corp Of America	Pilot	Office Supplies	72838134479	Pilot Precise V5RT Retractable Roller Ball Pen, Extra-Fine 0.5 mm, Navy Ink/Barrel, Dozen
+CIS000185	Verbatim70878023942708780	VER70878	5.95	70878	Verbatim Corporation	Verbatim	Technology Products	23942708780	Verbatim 32GB ERGO USB 3.0 FLASH DRIVE BLUE
+CIS000186	General Supplies6610010023169150215	BIS66100	3.31	66100	General Supply	General Supplies	Janitorial Supplies	10023169150215	General Supplies Sanitaire Vac Belt Sc600/Sc800 2/Pk 12Cs
+CIS000187	Verbatim70000023942700005	VER70000	7.38	70000	Verbatim Corporation	Verbatim	Technology Products	23942700005	Verbatim ToughMAX USB Flash Drive, 16GB, Black
+CIS000188	KossKSC2121299175545	T37708	6.66	KSC21	Koss	Koss	Technology Products	21299175545	Koss Sportclip Portable Headphone
+CIS000189	CascadesW30010067220693006	CSDW300	72.36	W300	Cascades PRO	Cascades	Janitorial Supplies	10067220693006	Cascades® Tissue Group PRO Tuff-Job S300 Airlaid Wipers, 12 x 13, White, 50/Pack, 16/Carton
+CIS000190	CLI29130026487291304	LEO29130	23.96	29130	Charles Leonard Inc	CLI	Office Supplies	26487291304	CLI Dry-erase Pocket Class Pack, 9" (0.8 ft) Width x 10" (0.8 ft) Height, 10/Set
+CIS000191	Dell2MMJP191081287746	DLL2MMJP	109.75	2MMJP	Dell Technologies	Dell	Technology Products	191081287746	Dell Toner Cartridge, f/1130/1135, 2,500 Page High Yield, BK
+CIS000192	Ergodyne11386720476113867	EGO11386	24.62	11386	Ergodyne Corporation	Ergodyne	Industrial & Safety	720476113867	Ergodyne ProFlex 100 Economy Spandex Back Support Brace, 2X-Large, 42" to 46" Waist, Black
+CIS000193	Ergodyne11388720476113881	EGO11388	24.62	11388	Ergodyne Corporation	Ergodyne	Industrial & Safety	720476113881	Ergodyne ProFlex 100 Economy Spandex Back Support Brace, 4X-Large, 52" to 58" Waist, Black
+CIS000194	Kensington83450085896834502	KMW83450	64.88	83450	Kensington	Kensington	Technology Products	85896834502	Kensington H1000 USB-C On-Ear Headset, Stereo, USB Type C, Wired, On-ear, Binaural, Circumaural, 6 ft Cable, Directional, Noise Cancelling Microphone, Black
+CIS000195	Prismacolor92805073640928058	SAN92805	13.8	92805	Newell Brands	Prismacolor	Office Supplies	73640928058	Prismacolor Scholar Colored Pencils, Assorted Lead, Assorted Wood Barrel, 24/Set
+CIS000196	Sharpie1810704071641049468	SAN1810704	17.74	1810704	Newell Brands	Sharpie	Office Supplies	71641049468	Sharpie Brush Tip Permanent Markers, Fine Marker Point, Brush Marker Point Style, Berry, Black, Blue, Brown, Green, Lime, Magenta, Orange, Purple, Red, Turquoise
+CIS000197	Technaxx4781810016320098	TAX4781	98.99	4781	Technaxx Deutschland GMBH	Technaxx	Technology Products	810016320098	Technaxx Mini LED Beamer TX-113, 1,800 lm, 800 x 400, Pixels
+CIS000198	Technaxx4869810016320319	TAX4869	128.99	4869	Technaxx Deutschland GMBH	Technaxx	Technology Products	810016320319	Technaxx Mini LED HD Beamer TX-127, 2,000 lm, 1280 x 720 Pixels
+CIS000199	Technaxx4923810016320364	TAX4923	118.99	4923	Technaxx Deutschland GMBH	Technaxx	Technology Products	810016320364	Technaxx Full HD Birdcam TX-165, 8 Mpixels, Black/Green

@@ -1,0 +1,1006 @@
+2026-02-28 15:18:38,352 - INFO - INFO : STARTING FUNCTION
+2026-02-28 15:18:38,352 - INFO - INFO : Opening Identification file identification.txt
+2026-02-28 15:18:38,352 - INFO - INFO : Last processed ID from identification file: None
+2026-02-28 15:18:38,366 - INFO - INFO : ################ Processing input 1 of 199 ################
+2026-02-28 15:18:38,366 - INFO - INFO : PROCESSING STRIKE ID : CIS000001
+2026-02-28 15:18:40,417 - INFO - INFO : PRICE IS : na
+2026-02-28 15:18:40,417 - INFO - INFO : STOCK IS : na
+2026-02-28 15:18:40,417 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:18:40,417 - INFO - INFO : ################ Processing input 2 of 199 ################
+2026-02-28 15:18:40,417 - INFO - INFO : PROCESSING STRIKE ID : CIS000002
+2026-02-28 15:18:42,091 - INFO - INFO : PRICE IS : na
+2026-02-28 15:18:42,091 - INFO - INFO : STOCK IS : na
+2026-02-28 15:18:42,091 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:18:42,092 - INFO - INFO : ################ Processing input 3 of 199 ################
+2026-02-28 15:18:42,092 - INFO - INFO : PROCESSING STRIKE ID : CIS000003
+2026-02-28 15:18:43,867 - INFO - INFO : PRICE IS : na
+2026-02-28 15:18:43,867 - INFO - INFO : STOCK IS : na
+2026-02-28 15:18:43,867 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:18:43,867 - INFO - INFO : ################ Processing input 4 of 199 ################
+2026-02-28 15:18:43,867 - INFO - INFO : PROCESSING STRIKE ID : CIS000004
+2026-02-28 15:18:45,879 - INFO - INFO : PRICE IS : na
+2026-02-28 15:18:45,879 - INFO - INFO : STOCK IS : na
+2026-02-28 15:18:45,879 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:18:45,879 - INFO - INFO : ################ Processing input 5 of 199 ################
+2026-02-28 15:18:45,879 - INFO - INFO : PROCESSING STRIKE ID : CIS000005
+2026-02-28 15:18:48,066 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:18:48,066 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:18:48,066 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:18:48,066 - INFO - INFO : ################ Processing input 6 of 199 ################
+2026-02-28 15:18:48,066 - INFO - INFO : PROCESSING STRIKE ID : CIS000006
+2026-02-28 15:18:51,001 - INFO - INFO : PRICE IS : 28.81
+2026-02-28 15:18:51,002 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:18:51,003 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/99810/Verbatim-461/16gb-Usb-Flash-Drive--5pk--Blue/
+2026-02-28 15:18:51,004 - INFO - INFO : ################ Processing input 7 of 199 ################
+2026-02-28 15:18:51,004 - INFO - INFO : PROCESSING STRIKE ID : CIS000007
+2026-02-28 15:18:53,421 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:18:53,423 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:18:53,424 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:18:53,425 - INFO - INFO : ################ Processing input 8 of 199 ################
+2026-02-28 15:18:53,425 - INFO - INFO : PROCESSING STRIKE ID : CIS000008
+2026-02-28 15:18:55,788 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:18:55,791 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:18:55,791 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:18:55,796 - INFO - INFO : ################ Processing input 9 of 199 ################
+2026-02-28 15:18:55,798 - INFO - INFO : PROCESSING STRIKE ID : CIS000009
+2026-02-28 15:18:57,782 - INFO - INFO : PRICE IS : 18.70
+2026-02-28 15:18:57,782 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:18:57,782 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/19987/Gamber-Johnson-3115/Passenger-Side-Wing-19987/
+2026-02-28 15:18:57,782 - INFO - INFO : ################ Processing input 10 of 199 ################
+2026-02-28 15:18:57,782 - INFO - INFO : PROCESSING STRIKE ID : CIS000010
+2026-02-28 15:18:59,666 - INFO - INFO : PRICE IS : 40.00
+2026-02-28 15:18:59,666 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:18:59,666 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/16626/Dial-Professional-1797/Fit-Touchfree-Dispenser-DIA16626/
+2026-02-28 15:18:59,666 - INFO - INFO : ################ Processing input 11 of 199 ################
+2026-02-28 15:18:59,666 - INFO - INFO : PROCESSING STRIKE ID : CIS000011
+2026-02-28 15:19:01,342 - INFO - INFO : PRICE IS : na
+2026-02-28 15:19:01,344 - INFO - INFO : STOCK IS : na
+2026-02-28 15:19:01,344 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:19:01,345 - INFO - INFO : ################ Processing input 12 of 199 ################
+2026-02-28 15:19:01,345 - INFO - INFO : PROCESSING STRIKE ID : CIS000012
+2026-02-28 15:19:03,296 - INFO - INFO : PRICE IS : 7.00
+2026-02-28 15:19:03,313 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:19:03,313 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/21606/Saunders-1113/Recycled-Clipboard-SAU21606/
+2026-02-28 15:19:03,315 - INFO - INFO : ################ Processing input 13 of 199 ################
+2026-02-28 15:19:03,315 - INFO - INFO : PROCESSING STRIKE ID : CIS000013
+2026-02-28 15:19:05,759 - INFO - INFO : PRICE IS : 15.08
+2026-02-28 15:19:05,761 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:19:05,762 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/199621/Maxell-266/B13-199621-Earset/
+2026-02-28 15:19:05,763 - INFO - INFO : ################ Processing input 14 of 199 ################
+2026-02-28 15:19:05,763 - INFO - INFO : PROCESSING STRIKE ID : CIS000014
+2026-02-28 15:23:48,343 - INFO - INFO : PRICE IS : na
+2026-02-28 15:23:48,343 - INFO - INFO : STOCK IS : na
+2026-02-28 15:23:48,343 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:23:48,343 - INFO - INFO : ################ Processing input 15 of 199 ################
+2026-02-28 15:23:48,359 - INFO - INFO : PROCESSING STRIKE ID : CIS000015
+2026-02-28 15:23:50,470 - INFO - INFO : PRICE IS : 109.53
+2026-02-28 15:23:50,470 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:23:50,470 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/07820/Itw-Pro-Brands-5277/Graffiti-And-Spray-Paint-Remover-ITW07820/
+2026-02-28 15:23:50,470 - INFO - INFO : ################ Processing input 16 of 199 ################
+2026-02-28 15:23:50,470 - INFO - INFO : PROCESSING STRIKE ID : CIS000016
+2026-02-28 15:23:52,684 - INFO - INFO : PRICE IS : 61.55
+2026-02-28 15:23:52,716 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:23:52,719 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/121201/Tork-3232/Mtork-Towel-Roll-TRK121201/
+2026-02-28 15:23:52,748 - INFO - INFO : ################ Processing input 17 of 199 ################
+2026-02-28 15:23:52,749 - INFO - INFO : PROCESSING STRIKE ID : CIS000017
+2026-02-28 15:23:54,664 - INFO - INFO : PRICE IS : na
+2026-02-28 15:23:54,666 - INFO - INFO : STOCK IS : na
+2026-02-28 15:23:54,666 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:23:54,667 - INFO - INFO : ################ Processing input 18 of 199 ################
+2026-02-28 15:23:54,668 - INFO - INFO : PROCESSING STRIKE ID : CIS000018
+2026-02-28 15:23:57,144 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:23:57,144 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:23:57,160 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:23:57,160 - INFO - INFO : ################ Processing input 19 of 199 ################
+2026-02-28 15:23:57,160 - INFO - INFO : PROCESSING STRIKE ID : CIS000019
+2026-02-28 15:23:58,982 - INFO - INFO : PRICE IS : 5.00
+2026-02-28 15:23:58,982 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:23:58,982 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/01701/Avery-Dennison-55/Side-Tab-Collated-Legal-Index-Dividers-AVE01701/
+2026-02-28 15:23:58,982 - INFO - INFO : ################ Processing input 20 of 199 ################
+2026-02-28 15:23:58,982 - INFO - INFO : PROCESSING STRIKE ID : CIS000020
+2026-02-28 15:24:00,802 - INFO - INFO : PRICE IS : na
+2026-02-28 15:24:00,803 - INFO - INFO : STOCK IS : na
+2026-02-28 15:24:00,803 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:24:00,805 - INFO - INFO : ################ Processing input 21 of 199 ################
+2026-02-28 15:24:00,805 - INFO - INFO : PROCESSING STRIKE ID : CIS000021
+2026-02-28 15:24:03,052 - INFO - INFO : PRICE IS : 81.42
+2026-02-28 15:24:03,052 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:24:03,052 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/71622/Lil-Drug-Store-1874/Store-Medicine-Dispenser-LIL71622/
+2026-02-28 15:24:03,052 - INFO - INFO : ################ Processing input 22 of 199 ################
+2026-02-28 15:24:03,052 - INFO - INFO : PROCESSING STRIKE ID : CIS000022
+2026-02-28 15:24:05,074 - INFO - INFO : PRICE IS : 27.42
+2026-02-28 15:24:05,075 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:24:05,076 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/7576/Impact-3217/5gallon-Container-IMP7576EA/
+2026-02-28 15:24:05,077 - INFO - INFO : ################ Processing input 23 of 199 ################
+2026-02-28 15:24:05,078 - INFO - INFO : PROCESSING STRIKE ID : CIS000023
+2026-02-28 15:24:07,421 - INFO - INFO : PRICE IS : 42.14
+2026-02-28 15:24:07,421 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:24:07,421 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/008710/PeetS-Coffee-5481/Caribou-Blend-Ground-Coffee-25-Oz-18carton-008710-ccf008710-CCF008710/
+2026-02-28 15:24:07,421 - INFO - INFO : ################ Processing input 24 of 199 ################
+2026-02-28 15:24:07,421 - INFO - INFO : PROCESSING STRIKE ID : CIS000024
+2026-02-28 15:24:09,297 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:24:09,297 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:24:09,297 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:24:09,297 - INFO - INFO : ################ Processing input 25 of 199 ################
+2026-02-28 15:24:09,313 - INFO - INFO : PROCESSING STRIKE ID : CIS000025
+2026-02-28 15:24:11,266 - INFO - INFO : PRICE IS : 71.14
+2026-02-28 15:24:11,267 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:24:11,268 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/PF220W1B/3m-4/Privacy-Filter/
+2026-02-28 15:24:11,269 - INFO - INFO : ################ Processing input 26 of 199 ################
+2026-02-28 15:24:11,270 - INFO - INFO : PROCESSING STRIKE ID : CIS000026
+2026-02-28 15:24:13,698 - INFO - INFO : PRICE IS : 21.01
+2026-02-28 15:24:13,700 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:24:13,700 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/22835/Avery-Dennison-55/Durable-Waterresistant-Labels-AVE22835/
+2026-02-28 15:24:13,702 - INFO - INFO : ################ Processing input 27 of 199 ################
+2026-02-28 15:24:13,702 - INFO - INFO : PROCESSING STRIKE ID : CIS000027
+2026-02-28 15:24:16,209 - INFO - INFO : PRICE IS : 110.96
+2026-02-28 15:24:16,210 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:24:16,211 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/501BL/Unisan-1965/Super-Loop-Wet-Mop-Head-Cottonsynthetic-Fiber-5inch-Headband-Small-Size-Blue-501bl-bwk501bl-BWK501BL/
+2026-02-28 15:24:16,212 - INFO - INFO : ################ Processing input 28 of 199 ################
+2026-02-28 15:24:16,213 - INFO - INFO : PROCESSING STRIKE ID : CIS000028
+2026-02-28 15:24:18,464 - INFO - INFO : PRICE IS : 9.00
+2026-02-28 15:24:18,465 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:24:18,466 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/90222/Tops-1963/Innovative-Steno-Project-Ruled-Notebook-TOP90222/
+2026-02-28 15:24:18,466 - INFO - INFO : ################ Processing input 29 of 199 ################
+2026-02-28 15:24:18,467 - INFO - INFO : PROCESSING STRIKE ID : CIS000029
+2026-02-28 15:24:20,761 - INFO - INFO : PRICE IS : 58.92
+2026-02-28 15:24:20,762 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:24:20,763 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/54038/Kleenex-5904/Essential-Hard-Roll-Towels-KCC54038/
+2026-02-28 15:24:20,764 - INFO - INFO : ################ Processing input 30 of 199 ################
+2026-02-28 15:24:20,764 - INFO - INFO : PROCESSING STRIKE ID : CIS000030
+2026-02-28 15:24:22,723 - INFO - INFO : PRICE IS : na
+2026-02-28 15:24:22,723 - INFO - INFO : STOCK IS : na
+2026-02-28 15:24:22,723 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:24:22,723 - INFO - INFO : ################ Processing input 31 of 199 ################
+2026-02-28 15:24:22,723 - INFO - INFO : PROCESSING STRIKE ID : CIS000031
+2026-02-28 15:24:24,566 - INFO - INFO : PRICE IS : na
+2026-02-28 15:24:24,568 - INFO - INFO : STOCK IS : na
+2026-02-28 15:24:24,568 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:24:24,569 - INFO - INFO : ################ Processing input 32 of 199 ################
+2026-02-28 15:24:24,570 - INFO - INFO : PROCESSING STRIKE ID : CIS000032
+2026-02-28 15:24:26,733 - INFO - INFO : PRICE IS : 28.01
+2026-02-28 15:24:26,734 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:24:26,735 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/H115/Cascades-5228/Select-Folded-Paper-Towels-Singlefold-1ply-9-X-945-Natural-Brown-250pac-h115-csdh115-CSDH115/
+2026-02-28 15:24:26,736 - INFO - INFO : ################ Processing input 33 of 199 ################
+2026-02-28 15:24:26,736 - INFO - INFO : PROCESSING STRIKE ID : CIS000033
+2026-02-28 15:24:29,000 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:24:29,001 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:24:29,002 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:24:29,003 - INFO - INFO : ################ Processing input 34 of 199 ################
+2026-02-28 15:24:29,003 - INFO - INFO : PROCESSING STRIKE ID : CIS000034
+2026-02-28 15:24:30,864 - INFO - INFO : PRICE IS : na
+2026-02-28 15:24:30,865 - INFO - INFO : STOCK IS : na
+2026-02-28 15:24:30,866 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:24:30,867 - INFO - INFO : ################ Processing input 35 of 199 ################
+2026-02-28 15:24:30,867 - INFO - INFO : PROCESSING STRIKE ID : CIS000035
+2026-02-28 15:24:32,654 - INFO - INFO : PRICE IS : na
+2026-02-28 15:24:32,654 - INFO - INFO : STOCK IS : na
+2026-02-28 15:24:32,654 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:24:32,654 - INFO - INFO : ################ Processing input 36 of 199 ################
+2026-02-28 15:24:32,654 - INFO - INFO : PROCESSING STRIKE ID : CIS000036
+2026-02-28 15:24:34,385 - INFO - INFO : PRICE IS : na
+2026-02-28 15:24:34,385 - INFO - INFO : STOCK IS : na
+2026-02-28 15:24:34,385 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:24:34,385 - INFO - INFO : ################ Processing input 37 of 199 ################
+2026-02-28 15:24:34,401 - INFO - INFO : PROCESSING STRIKE ID : CIS000037
+2026-02-28 15:24:36,767 - INFO - INFO : PRICE IS : 54.62
+2026-02-28 15:24:36,767 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:24:36,767 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/61503/Avery-Dennison-55/Surface-Safe-Id-Labels-AVE61503/
+2026-02-28 15:24:36,767 - INFO - INFO : ################ Processing input 38 of 199 ################
+2026-02-28 15:24:36,767 - INFO - INFO : PROCESSING STRIKE ID : CIS000038
+2026-02-28 15:24:39,098 - INFO - INFO : PRICE IS : 17.61
+2026-02-28 15:24:39,098 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:24:39,098 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/70240/Verbatim-461/Bluetooth-Multitrac-Led-Tablet-Mouse/
+2026-02-28 15:24:39,098 - INFO - INFO : ################ Processing input 39 of 199 ################
+2026-02-28 15:24:39,098 - INFO - INFO : PROCESSING STRIKE ID : CIS000039
+2026-02-28 15:24:41,182 - INFO - INFO : PRICE IS : 101.18
+2026-02-28 15:24:41,182 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:24:41,182 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/W511/Cascades-5228/Tuffjob-S500-High-Performance-Wipers-925-X-125-White-176box-10-Boxcarto-w511-csdw511-CSDW511/
+2026-02-28 15:24:41,182 - INFO - INFO : ################ Processing input 40 of 199 ################
+2026-02-28 15:24:41,182 - INFO - INFO : PROCESSING STRIKE ID : CIS000040
+2026-02-28 15:24:43,539 - INFO - INFO : PRICE IS : 5.00
+2026-02-28 15:24:43,542 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:24:43,543 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/16740/Avery-Dennison-55/Clear-View-Plastic-Dividers-AVE16740/
+2026-02-28 15:24:43,547 - INFO - INFO : ################ Processing input 41 of 199 ################
+2026-02-28 15:24:43,549 - INFO - INFO : PROCESSING STRIKE ID : CIS000041
+2026-02-28 15:24:45,754 - INFO - INFO : PRICE IS : 59.42
+2026-02-28 15:24:45,754 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:24:45,754 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/026530/New-England-Coffee-5229/Hazelnut-Crème-NCF026530/
+2026-02-28 15:24:45,754 - INFO - INFO : ################ Processing input 42 of 199 ################
+2026-02-28 15:24:45,754 - INFO - INFO : PROCESSING STRIKE ID : CIS000042
+2026-02-28 15:24:47,642 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:24:47,657 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:24:47,657 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:24:47,657 - INFO - INFO : ################ Processing input 43 of 199 ################
+2026-02-28 15:24:47,657 - INFO - INFO : PROCESSING STRIKE ID : CIS000043
+2026-02-28 15:24:49,839 - INFO - INFO : PRICE IS : 8.00
+2026-02-28 15:24:49,840 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:24:49,841 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/ART20005/Artistic-Products-Llc-1752/Punched-Metal-Pencil-Cup-AOPART20005/
+2026-02-28 15:24:49,842 - INFO - INFO : ################ Processing input 44 of 199 ################
+2026-02-28 15:24:49,842 - INFO - INFO : PROCESSING STRIKE ID : CIS000044
+2026-02-28 15:24:51,732 - INFO - INFO : PRICE IS : 49.57
+2026-02-28 15:24:51,733 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:24:51,733 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/504915/PeetS-Coffee-5481/House-Blend-PEE504915/
+2026-02-28 15:24:51,733 - INFO - INFO : ################ Processing input 45 of 199 ################
+2026-02-28 15:24:51,733 - INFO - INFO : PROCESSING STRIKE ID : CIS000045
+2026-02-28 15:24:53,566 - INFO - INFO : PRICE IS : 24.70
+2026-02-28 15:24:53,566 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:24:53,566 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/17930/Kind-Snacks-4364/Maple-Glazed-Pecansea-Salt-Nutspice-Bars-KND17930/
+2026-02-28 15:24:53,566 - INFO - INFO : ################ Processing input 46 of 199 ################
+2026-02-28 15:24:53,566 - INFO - INFO : PROCESSING STRIKE ID : CIS000046
+2026-02-28 15:24:55,432 - INFO - INFO : PRICE IS : 50.61
+2026-02-28 15:24:55,432 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:24:55,432 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/21620/Procter-And-Gamble-1920/360degree-Dusters-Refill-PGC21620CT/
+2026-02-28 15:24:55,432 - INFO - INFO : ################ Processing input 47 of 199 ################
+2026-02-28 15:24:55,432 - INFO - INFO : PROCESSING STRIKE ID : CIS000047
+2026-02-28 15:24:58,659 - INFO - INFO : PRICE IS : na
+2026-02-28 15:24:58,661 - INFO - INFO : STOCK IS : na
+2026-02-28 15:24:58,661 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:24:58,663 - INFO - INFO : ################ Processing input 48 of 199 ################
+2026-02-28 15:24:58,664 - INFO - INFO : PROCESSING STRIKE ID : CIS000048
+2026-02-28 15:25:00,759 - INFO - INFO : PRICE IS : 10.00
+2026-02-28 15:25:00,760 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:25:00,760 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/14481/Ansell-4907/Health-Nemesis-Safety-Glasses-ANS14481/
+2026-02-28 15:25:00,761 - INFO - INFO : ################ Processing input 49 of 199 ################
+2026-02-28 15:25:00,762 - INFO - INFO : PROCESSING STRIKE ID : CIS000049
+2026-02-28 15:25:02,907 - INFO - INFO : PRICE IS : 10.38
+2026-02-28 15:25:02,907 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:25:02,907 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/22609/Ansell-4907/Health-Nemesis-Safety-Glasses-ANS22609/
+2026-02-28 15:25:02,907 - INFO - INFO : ################ Processing input 50 of 199 ################
+2026-02-28 15:25:02,907 - INFO - INFO : PROCESSING STRIKE ID : CIS000050
+2026-02-28 15:25:04,838 - INFO - INFO : PRICE IS : 18.47
+2026-02-28 15:25:04,840 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:25:04,842 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/VC20/Koss-Headphones-236/Vc20-Headsetheadphone-Volume-Controller/
+2026-02-28 15:25:04,843 - INFO - INFO : ################ Processing input 51 of 199 ################
+2026-02-28 15:25:04,844 - INFO - INFO : PROCESSING STRIKE ID : CIS000051
+2026-02-28 15:25:06,771 - INFO - INFO : PRICE IS : 43.27
+2026-02-28 15:25:06,771 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:25:06,771 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/400WY/Morcon-5223/400wy-Morsoft-Hardwound-Ynotch-Towel-MOR400WY/
+2026-02-28 15:25:06,771 - INFO - INFO : ################ Processing input 52 of 199 ################
+2026-02-28 15:25:06,771 - INFO - INFO : PROCESSING STRIKE ID : CIS000052
+2026-02-28 15:25:08,738 - INFO - INFO : PRICE IS : 8.00
+2026-02-28 15:25:08,740 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:25:08,740 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/11293/Avery-Dennison-55/Pocket-Divider-AVE11293/
+2026-02-28 15:25:08,741 - INFO - INFO : ################ Processing input 53 of 199 ################
+2026-02-28 15:25:08,742 - INFO - INFO : PROCESSING STRIKE ID : CIS000053
+2026-02-28 15:25:10,992 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:25:10,992 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:25:10,992 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:25:10,992 - INFO - INFO : ################ Processing input 54 of 199 ################
+2026-02-28 15:25:10,992 - INFO - INFO : PROCESSING STRIKE ID : CIS000054
+2026-02-28 15:25:13,123 - INFO - INFO : PRICE IS : 49.93
+2026-02-28 15:25:13,125 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:25:13,125 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/40226/Ansell-4907/G40-Multipurpose-Work-Gloves-ANS40226/
+2026-02-28 15:25:13,127 - INFO - INFO : ################ Processing input 55 of 199 ################
+2026-02-28 15:25:13,127 - INFO - INFO : PROCESSING STRIKE ID : CIS000055
+2026-02-28 15:25:14,964 - INFO - INFO : PRICE IS : na
+2026-02-28 15:25:14,966 - INFO - INFO : STOCK IS : na
+2026-02-28 15:25:14,966 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:25:14,967 - INFO - INFO : ################ Processing input 56 of 199 ################
+2026-02-28 15:25:14,968 - INFO - INFO : PROCESSING STRIKE ID : CIS000056
+2026-02-28 15:25:17,132 - INFO - INFO : PRICE IS : 137.65
+2026-02-28 15:25:17,134 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:25:17,134 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/305690/Johnson-And-Johnson-1855/Concentrated-Deep-Reach-Fogger-15-Oz-Aerosol-Spray-3pack-12-Packscarton-305690-sjn305690-SJN305690/
+2026-02-28 15:25:17,136 - INFO - INFO : ################ Processing input 57 of 199 ################
+2026-02-28 15:25:17,136 - INFO - INFO : PROCESSING STRIKE ID : CIS000057
+2026-02-28 15:25:19,732 - INFO - INFO : PRICE IS : 4.00
+2026-02-28 15:25:19,732 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:25:19,732 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/34155/Kleenex-5904/Kimwipes-Delicate-Task-Wipers-KCC34155/
+2026-02-28 15:25:19,732 - INFO - INFO : ################ Processing input 58 of 199 ################
+2026-02-28 15:25:19,732 - INFO - INFO : PROCESSING STRIKE ID : CIS000058
+2026-02-28 15:25:22,592 - INFO - INFO : PRICE IS : 2.00
+2026-02-28 15:25:22,592 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:25:22,592 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/33930/C-Line-1779/Twopocket-Heavyweight-Poly-Portfolio-Folder-With-Threehole-Punch-Assorted-Primary-Colors--1-Folder-color-May-Vary-CLI33930/
+2026-02-28 15:25:22,592 - INFO - INFO : ################ Processing input 59 of 199 ################
+2026-02-28 15:25:22,596 - INFO - INFO : PROCESSING STRIKE ID : CIS000059
+2026-02-28 15:25:24,348 - INFO - INFO : PRICE IS : na
+2026-02-28 15:25:24,355 - INFO - INFO : STOCK IS : na
+2026-02-28 15:25:24,356 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:25:24,356 - INFO - INFO : ################ Processing input 60 of 199 ################
+2026-02-28 15:25:24,356 - INFO - INFO : PROCESSING STRIKE ID : CIS000060
+2026-02-28 15:25:26,986 - INFO - INFO : PRICE IS : na
+2026-02-28 15:25:26,988 - INFO - INFO : STOCK IS : na
+2026-02-28 15:25:26,988 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:25:26,989 - INFO - INFO : ################ Processing input 61 of 199 ################
+2026-02-28 15:25:26,990 - INFO - INFO : PROCESSING STRIKE ID : CIS000061
+2026-02-28 15:25:29,198 - INFO - INFO : PRICE IS : na
+2026-02-28 15:25:29,198 - INFO - INFO : STOCK IS : na
+2026-02-28 15:25:29,198 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:25:29,198 - INFO - INFO : ################ Processing input 62 of 199 ################
+2026-02-28 15:25:29,198 - INFO - INFO : PROCESSING STRIKE ID : CIS000062
+2026-02-28 15:25:31,355 - INFO - INFO : PRICE IS : na
+2026-02-28 15:25:31,365 - INFO - INFO : STOCK IS : na
+2026-02-28 15:25:31,392 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:25:31,413 - INFO - INFO : ################ Processing input 63 of 199 ################
+2026-02-28 15:25:31,447 - INFO - INFO : PROCESSING STRIKE ID : CIS000063
+2026-02-28 15:25:34,629 - INFO - INFO : PRICE IS : 20.23
+2026-02-28 15:25:34,645 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:25:34,645 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/14433/Avery-Dennison-55/Avery-Big-Tab-Printable-Label-Dividers-Easy-Peel-Labels-8-Tabs-AVE14433/
+2026-02-28 15:25:34,647 - INFO - INFO : ################ Processing input 64 of 199 ################
+2026-02-28 15:25:34,648 - INFO - INFO : PROCESSING STRIKE ID : CIS000064
+2026-02-28 15:25:36,717 - INFO - INFO : PRICE IS : 79.95
+2026-02-28 15:25:36,717 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:25:36,717 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/12EL/Dart-2487/Cappuccino-Dome-Sipper-Lids-Fits-12-Oz-Hot-Cups-Plastic-White-1000carton-12el-dcc12el-DCC12EL/
+2026-02-28 15:25:36,717 - INFO - INFO : ################ Processing input 65 of 199 ################
+2026-02-28 15:25:36,717 - INFO - INFO : PROCESSING STRIKE ID : CIS000065
+2026-02-28 15:25:38,714 - INFO - INFO : PRICE IS : 61.29
+2026-02-28 15:25:38,715 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:25:38,716 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/8707002/Fellowes-166/Antifatigue-Wellness-Mat/
+2026-02-28 15:25:38,717 - INFO - INFO : ################ Processing input 66 of 199 ################
+2026-02-28 15:25:38,719 - INFO - INFO : PROCESSING STRIKE ID : CIS000066
+2026-02-28 15:25:41,332 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:25:41,332 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:25:41,332 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:25:41,349 - INFO - INFO : ################ Processing input 67 of 199 ################
+2026-02-28 15:25:41,350 - INFO - INFO : PROCESSING STRIKE ID : CIS000067
+2026-02-28 15:25:43,307 - INFO - INFO : PRICE IS : na
+2026-02-28 15:25:43,307 - INFO - INFO : STOCK IS : na
+2026-02-28 15:25:43,307 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:25:43,307 - INFO - INFO : ################ Processing input 68 of 199 ################
+2026-02-28 15:25:43,307 - INFO - INFO : PROCESSING STRIKE ID : CIS000068
+2026-02-28 15:25:45,724 - INFO - INFO : PRICE IS : 19.42
+2026-02-28 15:25:45,729 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:25:45,732 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/33951/Unibal-6213/207-Retractable-Gel-UBC33951/
+2026-02-28 15:25:45,733 - INFO - INFO : ################ Processing input 69 of 199 ################
+2026-02-28 15:25:45,735 - INFO - INFO : PROCESSING STRIKE ID : CIS000069
+2026-02-28 15:25:47,615 - INFO - INFO : PRICE IS : 23.33
+2026-02-28 15:25:47,617 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:25:47,617 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/LS85110G/3m-4/Selfsealing-Laminating-Pouch-Ls85110g/
+2026-02-28 15:25:47,617 - INFO - INFO : ################ Processing input 70 of 199 ################
+2026-02-28 15:25:47,619 - INFO - INFO : PROCESSING STRIKE ID : CIS000070
+2026-02-28 15:25:50,650 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:25:50,652 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:25:50,652 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:25:50,653 - INFO - INFO : ################ Processing input 71 of 199 ################
+2026-02-28 15:25:50,654 - INFO - INFO : PROCESSING STRIKE ID : CIS000071
+2026-02-28 15:25:53,135 - INFO - INFO : PRICE IS : na
+2026-02-28 15:25:53,135 - INFO - INFO : STOCK IS : na
+2026-02-28 15:25:53,135 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:25:53,135 - INFO - INFO : ################ Processing input 72 of 199 ################
+2026-02-28 15:25:53,135 - INFO - INFO : PROCESSING STRIKE ID : CIS000072
+2026-02-28 15:25:56,682 - INFO - INFO : PRICE IS : 1248.00
+2026-02-28 15:25:56,684 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:25:56,684 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/77290/Da-Lite-1189/Dalite-Model-C-Series-Projection-Screen--Wall-Or-Ceiling-Mounted-Manual-Screen-For-Large-Rooms--1/
+2026-02-28 15:25:56,686 - INFO - INFO : ################ Processing input 73 of 199 ################
+2026-02-28 15:25:56,687 - INFO - INFO : PROCESSING STRIKE ID : CIS000073
+2026-02-28 15:25:59,293 - INFO - INFO : PRICE IS : 82.66
+2026-02-28 15:25:59,293 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:25:59,293 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/91371/Kleenex-5904/Waterless-Cleaning-Wipes-KCC91371CT/
+2026-02-28 15:25:59,293 - INFO - INFO : ################ Processing input 74 of 199 ################
+2026-02-28 15:25:59,293 - INFO - INFO : PROCESSING STRIKE ID : CIS000074
+2026-02-28 15:26:02,132 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:26:02,132 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:26:02,132 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:26:02,148 - INFO - INFO : ################ Processing input 75 of 199 ################
+2026-02-28 15:26:02,148 - INFO - INFO : PROCESSING STRIKE ID : CIS000075
+2026-02-28 15:26:04,559 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:26:04,559 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:26:04,559 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:26:04,565 - INFO - INFO : ################ Processing input 76 of 199 ################
+2026-02-28 15:26:04,565 - INFO - INFO : PROCESSING STRIKE ID : CIS000076
+2026-02-28 15:26:07,004 - INFO - INFO : PRICE IS : 9.00
+2026-02-28 15:26:07,008 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:26:07,017 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/10240/Numi-Tea-4384/Orange-Spice-White-Tea-NUM10240/
+2026-02-28 15:26:07,031 - INFO - INFO : ################ Processing input 77 of 199 ################
+2026-02-28 15:26:07,036 - INFO - INFO : PROCESSING STRIKE ID : CIS000077
+2026-02-28 15:26:09,151 - INFO - INFO : PRICE IS : 33.90
+2026-02-28 15:26:09,166 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:26:09,166 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/15020/Dial-Professional-1797/Total-All-Purpose-Bath-And-Kitchen-Cleanser-DIA15020CT/
+2026-02-28 15:26:09,166 - INFO - INFO : ################ Processing input 78 of 199 ################
+2026-02-28 15:26:09,166 - INFO - INFO : PROCESSING STRIKE ID : CIS000078
+2026-02-28 15:26:11,308 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:26:11,308 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:26:11,316 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:26:11,316 - INFO - INFO : ################ Processing input 79 of 199 ################
+2026-02-28 15:26:11,316 - INFO - INFO : PROCESSING STRIKE ID : CIS000079
+2026-02-28 15:26:13,616 - INFO - INFO : PRICE IS : 45.46
+2026-02-28 15:26:13,616 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:26:13,616 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/09551/Kleenex-5904/Jrt-Unit-Bathroom-Tissue-Dispenser-KCC09551/
+2026-02-28 15:26:13,616 - INFO - INFO : ################ Processing input 80 of 199 ################
+2026-02-28 15:26:13,616 - INFO - INFO : PROCESSING STRIKE ID : CIS000080
+2026-02-28 15:26:16,074 - INFO - INFO : PRICE IS : 56.24
+2026-02-28 15:26:16,075 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:26:16,076 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/7714001/Fellowes-166/Smoothmove-Shipping-Case/
+2026-02-28 15:26:16,077 - INFO - INFO : ################ Processing input 81 of 199 ################
+2026-02-28 15:26:16,077 - INFO - INFO : PROCESSING STRIKE ID : CIS000081
+2026-02-28 15:26:18,692 - INFO - INFO : PRICE IS : 51.70
+2026-02-28 15:26:18,692 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:26:18,692 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/80595/Kleenex-5904/Jumbo-Roll-Dispenser-KCC80596/
+2026-02-28 15:26:18,692 - INFO - INFO : ################ Processing input 82 of 199 ################
+2026-02-28 15:26:18,692 - INFO - INFO : PROCESSING STRIKE ID : CIS000082
+2026-02-28 15:26:20,848 - INFO - INFO : PRICE IS : 92.15
+2026-02-28 15:26:20,848 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:26:20,848 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/55440/3m-4/Easy-Shine-Applicator-Reusable-Pouches-MMM55440/
+2026-02-28 15:26:20,848 - INFO - INFO : ################ Processing input 83 of 199 ################
+2026-02-28 15:26:20,848 - INFO - INFO : PROCESSING STRIKE ID : CIS000083
+2026-02-28 15:26:22,866 - INFO - INFO : PRICE IS : 23.60
+2026-02-28 15:26:22,866 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:26:22,866 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/AH190/Kantek-Inc-1857/Acrylic-Cfold-Dispenser/
+2026-02-28 15:26:22,866 - INFO - INFO : ################ Processing input 84 of 199 ################
+2026-02-28 15:26:22,866 - INFO - INFO : PROCESSING STRIKE ID : CIS000084
+2026-02-28 15:26:25,271 - INFO - INFO : PRICE IS : 26.99
+2026-02-28 15:26:25,272 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:26:25,272 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/6992/Monoprice-5418/Monoprice-Cat5e-24awg-Stp-Ethernet-Network-Patch-Cable-100ft-Gray--100-Ft-Category-5e-Network-Cabl/
+2026-02-28 15:26:25,273 - INFO - INFO : ################ Processing input 85 of 199 ################
+2026-02-28 15:26:25,275 - INFO - INFO : PROCESSING STRIKE ID : CIS000085
+2026-02-28 15:26:27,150 - INFO - INFO : PRICE IS : 55.83
+2026-02-28 15:26:27,150 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:26:27,150 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/17704/Ergodyne-4276/Proflex-9002-Certified-Fullfinger-Antivibration-Gloves-EGO17704/
+2026-02-28 15:26:27,150 - INFO - INFO : ################ Processing input 86 of 199 ################
+2026-02-28 15:26:27,150 - INFO - INFO : PROCESSING STRIKE ID : CIS000086
+2026-02-28 15:26:29,440 - INFO - INFO : PRICE IS : 26.82
+2026-02-28 15:26:29,441 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:26:29,442 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/98206/Avery-Dennison-55/Permanent-Marker-AVE98206/
+2026-02-28 15:26:29,443 - INFO - INFO : ################ Processing input 87 of 199 ################
+2026-02-28 15:26:29,445 - INFO - INFO : PROCESSING STRIKE ID : CIS000087
+2026-02-28 15:26:32,225 - INFO - INFO : PRICE IS : 59.23
+2026-02-28 15:26:32,225 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:26:32,225 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/026480/New-England-Coffee-5229/Coffee-Portion-Packs-Eye-Opener-Blend-25-Oz-Pack-24box-026480-ncf026480-Pg428-NCF026480/
+2026-02-28 15:26:32,225 - INFO - INFO : ################ Processing input 88 of 199 ################
+2026-02-28 15:26:32,225 - INFO - INFO : PROCESSING STRIKE ID : CIS000088
+2026-02-28 15:26:34,452 - INFO - INFO : PRICE IS : 11.94
+2026-02-28 15:26:34,453 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:26:34,454 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/P569006/Eaton-1191/P569006-High-Speed-Hdmi-Cable-With-Ethernet-P569006/
+2026-02-28 15:26:34,455 - INFO - INFO : ################ Processing input 89 of 199 ################
+2026-02-28 15:26:34,455 - INFO - INFO : PROCESSING STRIKE ID : CIS000089
+2026-02-28 15:26:36,466 - INFO - INFO : PRICE IS : 19.42
+2026-02-28 15:26:36,466 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:26:36,466 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/33950/Unibal-6213/207-Retractable-Gel-UBC33950/
+2026-02-28 15:26:36,466 - INFO - INFO : ################ Processing input 90 of 199 ################
+2026-02-28 15:26:36,466 - INFO - INFO : PROCESSING STRIKE ID : CIS000090
+2026-02-28 15:26:38,972 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:26:38,972 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:26:38,972 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:26:38,972 - INFO - INFO : ################ Processing input 91 of 199 ################
+2026-02-28 15:26:38,972 - INFO - INFO : PROCESSING STRIKE ID : CIS000091
+2026-02-28 15:26:40,953 - INFO - INFO : PRICE IS : 163.48
+2026-02-28 15:26:40,955 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:26:40,956 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/MS2000/Boardwalk-2517/Threeply-General-Use-Face-Mask-Polypropylene-One-Size-Fits-Most-Blue-50box-ms2000-bwkms2000-BWKMS2000/
+2026-02-28 15:26:40,956 - INFO - INFO : ################ Processing input 92 of 199 ################
+2026-02-28 15:26:40,957 - INFO - INFO : PROCESSING STRIKE ID : CIS000092
+2026-02-28 15:26:43,626 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:26:43,627 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:26:43,628 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:26:43,629 - INFO - INFO : ################ Processing input 93 of 199 ################
+2026-02-28 15:26:43,630 - INFO - INFO : PROCESSING STRIKE ID : CIS000093
+2026-02-28 15:26:45,866 - INFO - INFO : PRICE IS : 51.36
+2026-02-28 15:26:45,866 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:26:45,866 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/N050/Cascades-5228/Select-Dinner-Napkins-1ply-16-X-15-White-250pack-12carton-n050-csdn050-CSDN050/
+2026-02-28 15:26:45,866 - INFO - INFO : ################ Processing input 94 of 199 ################
+2026-02-28 15:26:45,866 - INFO - INFO : PROCESSING STRIKE ID : CIS000094
+2026-02-28 15:26:48,166 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:26:48,183 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:26:48,184 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:26:48,186 - INFO - INFO : ################ Processing input 95 of 199 ################
+2026-02-28 15:26:48,186 - INFO - INFO : PROCESSING STRIKE ID : CIS000095
+2026-02-28 15:26:50,266 - INFO - INFO : PRICE IS : 17.53
+2026-02-28 15:26:50,267 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:26:50,267 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/40523/Pendaflex-4749/Glow-File-Folder-PFX40523/
+2026-02-28 15:26:50,268 - INFO - INFO : ################ Processing input 96 of 199 ################
+2026-02-28 15:26:50,269 - INFO - INFO : PROCESSING STRIKE ID : CIS000096
+2026-02-28 15:26:54,125 - INFO - INFO : PRICE IS : 25.00
+2026-02-28 15:26:54,127 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:26:54,127 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/ART20009/Artistic-Products-Llc-1752/Punched-Metal-File-Sorter-AOPART20009/
+2026-02-28 15:26:54,128 - INFO - INFO : ################ Processing input 97 of 199 ################
+2026-02-28 15:26:54,129 - INFO - INFO : PROCESSING STRIKE ID : CIS000097
+2026-02-28 15:26:56,300 - INFO - INFO : PRICE IS : 11.00
+2026-02-28 15:26:56,301 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:26:56,302 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/61410/Lee-Products-Company-1871/Tippi-Micro-Gel-Grips-LEE61410/
+2026-02-28 15:26:56,303 - INFO - INFO : ################ Processing input 98 of 199 ################
+2026-02-28 15:26:56,304 - INFO - INFO : PROCESSING STRIKE ID : CIS000098
+2026-02-28 15:26:58,408 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:26:58,410 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:26:58,410 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:26:58,411 - INFO - INFO : ################ Processing input 99 of 199 ################
+2026-02-28 15:26:58,412 - INFO - INFO : PROCESSING STRIKE ID : CIS000099
+2026-02-28 15:27:00,420 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:27:00,423 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:27:00,423 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:27:00,425 - INFO - INFO : ################ Processing input 100 of 199 ################
+2026-02-28 15:27:00,426 - INFO - INFO : PROCESSING STRIKE ID : CIS000100
+2026-02-28 15:27:02,446 - INFO - INFO : PRICE IS : 112.23
+2026-02-28 15:27:02,446 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:27:02,446 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/PET20/Boardwalk-2517/Clear-Plastic-Pet-Cups-20-Oz-50sleeve-20-Sleevescarton-pet20-bwkpet20-BWKPET20/
+2026-02-28 15:27:02,446 - INFO - INFO : ################ Processing input 101 of 199 ################
+2026-02-28 15:27:02,446 - INFO - INFO : PROCESSING STRIKE ID : CIS000101
+2026-02-28 15:27:04,331 - INFO - INFO : PRICE IS : 12.12
+2026-02-28 15:27:04,331 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:27:04,331 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/77106/Charles-Leonard-1774/6inch-Open-Center-Protractor-LEO77106/
+2026-02-28 15:27:04,331 - INFO - INFO : ################ Processing input 102 of 199 ################
+2026-02-28 15:27:04,331 - INFO - INFO : PROCESSING STRIKE ID : CIS000102
+2026-02-28 15:27:06,210 - INFO - INFO : PRICE IS : 73.09
+2026-02-28 15:27:06,210 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:27:06,210 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/62138/C-Line-1779/Nonglare-Vinyl-Project-Folder-CLI62138/
+2026-02-28 15:27:06,216 - INFO - INFO : ################ Processing input 103 of 199 ################
+2026-02-28 15:27:06,216 - INFO - INFO : PROCESSING STRIKE ID : CIS000103
+2026-02-28 15:27:07,935 - INFO - INFO : PRICE IS : na
+2026-02-28 15:27:07,935 - INFO - INFO : STOCK IS : na
+2026-02-28 15:27:07,935 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:27:07,935 - INFO - INFO : ################ Processing input 104 of 199 ################
+2026-02-28 15:27:07,951 - INFO - INFO : PROCESSING STRIKE ID : CIS000104
+2026-02-28 15:27:10,100 - INFO - INFO : PRICE IS : 26.47
+2026-02-28 15:27:10,100 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:27:10,100 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/1956/3m-4/Box-Lock-Dispenser-Packaging-Tape-MMM1956/
+2026-02-28 15:27:10,100 - INFO - INFO : ################ Processing input 105 of 199 ################
+2026-02-28 15:27:10,100 - INFO - INFO : PROCESSING STRIKE ID : CIS000105
+2026-02-28 15:27:11,932 - INFO - INFO : PRICE IS : na
+2026-02-28 15:27:11,948 - INFO - INFO : STOCK IS : na
+2026-02-28 15:27:11,949 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:27:11,949 - INFO - INFO : ################ Processing input 106 of 199 ################
+2026-02-28 15:27:11,949 - INFO - INFO : PROCESSING STRIKE ID : CIS000106
+2026-02-28 15:27:14,017 - INFO - INFO : PRICE IS : 59.40
+2026-02-28 15:27:14,017 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:27:14,017 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/319250/Johnson-And-Johnson-1855/Lemon-Enhancing-Polish-Wipes-SJN336297/
+2026-02-28 15:27:14,017 - INFO - INFO : ################ Processing input 107 of 199 ################
+2026-02-28 15:27:14,017 - INFO - INFO : PROCESSING STRIKE ID : CIS000107
+2026-02-28 15:27:16,320 - INFO - INFO : PRICE IS : 22.69
+2026-02-28 15:27:16,320 - INFO - INFO : STOCK IS : Manufacturer Drop Ship
+2026-02-28 15:27:16,320 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/18629/Premier-Mounts-1012/Gamberjohnson-Faceplate-Federal-Signal-Pathfind/
+2026-02-28 15:27:16,320 - INFO - INFO : ################ Processing input 108 of 199 ################
+2026-02-28 15:27:16,320 - INFO - INFO : PROCESSING STRIKE ID : CIS000108
+2026-02-28 15:27:18,422 - INFO - INFO : PRICE IS : 25.37
+2026-02-28 15:27:18,422 - INFO - INFO : STOCK IS : Manufacturer Drop Ship
+2026-02-28 15:27:18,422 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/15001A/Dymo-142/Dymo-Sh-King-Marker-Black-Box-Tril-12-Markers-Pe-15001a/
+2026-02-28 15:27:18,422 - INFO - INFO : ################ Processing input 109 of 199 ################
+2026-02-28 15:27:18,422 - INFO - INFO : PROCESSING STRIKE ID : CIS000109
+2026-02-28 15:27:20,333 - INFO - INFO : PRICE IS : 8.00
+2026-02-28 15:27:20,335 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:27:20,335 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/11846/Avery-Dennison-55/Ready-Index-131-Tab-Dividers-AVE11846/
+2026-02-28 15:27:20,336 - INFO - INFO : ################ Processing input 110 of 199 ################
+2026-02-28 15:27:20,336 - INFO - INFO : PROCESSING STRIKE ID : CIS000110
+2026-02-28 15:27:22,365 - INFO - INFO : PRICE IS : 22.16
+2026-02-28 15:27:22,365 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:27:22,365 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/20215/Tops-1963/Legal-Ruled-Writing-Pad-TOP20215/
+2026-02-28 15:27:22,382 - INFO - INFO : ################ Processing input 111 of 199 ################
+2026-02-28 15:27:22,384 - INFO - INFO : PROCESSING STRIKE ID : CIS000111
+2026-02-28 15:27:24,182 - INFO - INFO : PRICE IS : 25.55
+2026-02-28 15:27:24,182 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:27:24,182 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/70236/Verbatim-461/Verbatim-Usbc-Mini-Optical-Travel-Mousered--Optical--Cable--Red--Usb-Type-C-70236/
+2026-02-28 15:27:24,182 - INFO - INFO : ################ Processing input 112 of 199 ################
+2026-02-28 15:27:24,182 - INFO - INFO : PROCESSING STRIKE ID : CIS000112
+2026-02-28 15:27:26,073 - INFO - INFO : PRICE IS : 38.98
+2026-02-28 15:27:26,074 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:27:26,074 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/10109/Extreme-Networks-164/Standard-Power-Cord/
+2026-02-28 15:27:26,075 - INFO - INFO : ################ Processing input 113 of 199 ################
+2026-02-28 15:27:26,076 - INFO - INFO : PROCESSING STRIKE ID : CIS000113
+2026-02-28 15:27:27,955 - INFO - INFO : PRICE IS : 21.76
+2026-02-28 15:27:27,955 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:27:27,955 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/22565/Avery-Dennison-55/Sure-Feed-Glossy-White-Square-Labels-AVE22565/
+2026-02-28 15:27:27,955 - INFO - INFO : ################ Processing input 114 of 199 ################
+2026-02-28 15:27:27,955 - INFO - INFO : PROCESSING STRIKE ID : CIS000114
+2026-02-28 15:27:29,766 - INFO - INFO : PRICE IS : 154.21
+2026-02-28 15:27:29,766 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:27:29,766 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/6812/Comelit-6240/Comelit-Desk-Base-For-Maxi-Monitor--3inch-Height-X-41inch-Width-X-43inch-Depth--Desk--Plastic-Steel--T/
+2026-02-28 15:27:29,766 - INFO - INFO : ################ Processing input 115 of 199 ################
+2026-02-28 15:27:29,766 - INFO - INFO : PROCESSING STRIKE ID : CIS000115
+2026-02-28 15:27:31,637 - INFO - INFO : PRICE IS : 107.60
+2026-02-28 15:27:31,639 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:27:31,639 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/47044/Kleenex-5904/L20-Towels-Popup-Box-4ply-91-X-168-Unscented-White-88box-10-Boxesca-47044-kcc47044-KCC47044/
+2026-02-28 15:27:31,640 - INFO - INFO : ################ Processing input 116 of 199 ################
+2026-02-28 15:27:31,641 - INFO - INFO : PROCESSING STRIKE ID : CIS000116
+2026-02-28 15:27:33,532 - INFO - INFO : PRICE IS : 102.44
+2026-02-28 15:27:33,532 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:27:33,532 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/20612/Sterno-5835/Ethanol-Gel-Chafing-Fuel-Can-170-G-72carton-20612-ste20612-STE20612/
+2026-02-28 15:27:33,532 - INFO - INFO : ################ Processing input 117 of 199 ################
+2026-02-28 15:27:33,532 - INFO - INFO : PROCESSING STRIKE ID : CIS000117
+2026-02-28 15:27:36,264 - INFO - INFO : PRICE IS : 10.86
+2026-02-28 15:27:36,266 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:27:36,266 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/01221/Method-Products-Inc.-2297/Antibacterial-Toilet-Cleaner-MTH01221/
+2026-02-28 15:27:36,268 - INFO - INFO : ################ Processing input 118 of 199 ################
+2026-02-28 15:27:36,268 - INFO - INFO : PROCESSING STRIKE ID : CIS000118
+2026-02-28 15:27:38,432 - INFO - INFO : PRICE IS : 7.00
+2026-02-28 15:27:38,432 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:27:38,432 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/67921/Smead-Manufacturing-1945/Ets-Colorcoded-Yearly-Labels-SMD67921/
+2026-02-28 15:27:38,432 - INFO - INFO : ################ Processing input 119 of 199 ################
+2026-02-28 15:27:38,432 - INFO - INFO : PROCESSING STRIKE ID : CIS000119
+2026-02-28 15:27:40,459 - INFO - INFO : PRICE IS : 25.97
+2026-02-28 15:27:40,459 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:27:40,459 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/31451/Pilot-Corporation-1915/Gel-Pen-PIL31451/
+2026-02-28 15:27:40,459 - INFO - INFO : ################ Processing input 120 of 199 ################
+2026-02-28 15:27:40,467 - INFO - INFO : PROCESSING STRIKE ID : CIS000120
+2026-02-28 15:27:42,978 - INFO - INFO : PRICE IS : 13.00
+2026-02-28 15:27:42,979 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:27:42,979 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/24514/Ergodyne-4276/Glowear-8249z-Hivis-Surveyors-Vest-EGO24514/
+2026-02-28 15:27:42,980 - INFO - INFO : ################ Processing input 121 of 199 ################
+2026-02-28 15:27:42,981 - INFO - INFO : PROCESSING STRIKE ID : CIS000121
+2026-02-28 15:27:45,307 - INFO - INFO : PRICE IS : na
+2026-02-28 15:27:45,308 - INFO - INFO : STOCK IS : na
+2026-02-28 15:27:45,308 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:27:45,308 - INFO - INFO : ################ Processing input 122 of 199 ################
+2026-02-28 15:27:45,308 - INFO - INFO : PROCESSING STRIKE ID : CIS000122
+2026-02-28 15:27:47,346 - INFO - INFO : PRICE IS : na
+2026-02-28 15:27:47,346 - INFO - INFO : STOCK IS : na
+2026-02-28 15:27:47,346 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:27:47,346 - INFO - INFO : ################ Processing input 123 of 199 ################
+2026-02-28 15:27:47,346 - INFO - INFO : PROCESSING STRIKE ID : CIS000123
+2026-02-28 15:27:49,570 - INFO - INFO : PRICE IS : 17.43
+2026-02-28 15:27:49,571 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:27:49,571 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/5816/Avery-Dennison-55/Trueblock-Shipping-Labels-AVE5816/
+2026-02-28 15:27:49,572 - INFO - INFO : ################ Processing input 124 of 199 ################
+2026-02-28 15:27:49,573 - INFO - INFO : PROCESSING STRIKE ID : CIS000124
+2026-02-28 15:27:51,335 - INFO - INFO : PRICE IS : 59.15
+2026-02-28 15:27:51,335 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:27:51,335 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/1401/Gen-4747/Cocktail-Napkins-1ply-9-X-9-Black-4000carton-1401-gen1401-GEN1401/
+2026-02-28 15:27:51,335 - INFO - INFO : ################ Processing input 125 of 199 ################
+2026-02-28 15:27:51,335 - INFO - INFO : PROCESSING STRIKE ID : CIS000125
+2026-02-28 15:27:53,332 - INFO - INFO : PRICE IS : na
+2026-02-28 15:27:53,338 - INFO - INFO : STOCK IS : na
+2026-02-28 15:27:53,338 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:27:53,338 - INFO - INFO : ################ Processing input 126 of 199 ################
+2026-02-28 15:27:53,338 - INFO - INFO : PROCESSING STRIKE ID : CIS000126
+2026-02-28 15:27:55,504 - INFO - INFO : PRICE IS : 11.96
+2026-02-28 15:27:55,504 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:27:55,504 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/224/Arrow-Fastners-3416/5050-14in-Plier-Staples/
+2026-02-28 15:27:55,504 - INFO - INFO : ################ Processing input 127 of 199 ################
+2026-02-28 15:27:55,504 - INFO - INFO : PROCESSING STRIKE ID : CIS000127
+2026-02-28 15:27:57,482 - INFO - INFO : PRICE IS : 85.97
+2026-02-28 15:27:57,482 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:27:57,482 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/29612/3m-4/3m-Tb-Quat-Disinfectant-29612-Mmm29612-MMM29612/
+2026-02-28 15:27:57,482 - INFO - INFO : ################ Processing input 128 of 199 ################
+2026-02-28 15:27:57,482 - INFO - INFO : PROCESSING STRIKE ID : CIS000128
+2026-02-28 15:27:59,828 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:27:59,829 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:27:59,830 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:27:59,831 - INFO - INFO : ################ Processing input 129 of 199 ################
+2026-02-28 15:27:59,831 - INFO - INFO : PROCESSING STRIKE ID : CIS000129
+2026-02-28 15:28:01,867 - INFO - INFO : PRICE IS : na
+2026-02-28 15:28:01,869 - INFO - INFO : STOCK IS : na
+2026-02-28 15:28:01,870 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:28:01,871 - INFO - INFO : ################ Processing input 130 of 199 ################
+2026-02-28 15:28:01,872 - INFO - INFO : PROCESSING STRIKE ID : CIS000130
+2026-02-28 15:28:04,633 - INFO - INFO : PRICE IS : 62.49
+2026-02-28 15:28:04,634 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:28:04,635 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/B040/Cascades-5228/2ply-Bathroom-Tissue-Roll-CSDB040/
+2026-02-28 15:28:04,636 - INFO - INFO : ################ Processing input 131 of 199 ################
+2026-02-28 15:28:04,637 - INFO - INFO : PROCESSING STRIKE ID : CIS000131
+2026-02-28 15:28:07,142 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:28:07,142 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:28:07,142 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:28:07,142 - INFO - INFO : ################ Processing input 132 of 199 ################
+2026-02-28 15:28:07,142 - INFO - INFO : PROCESSING STRIKE ID : CIS000132
+2026-02-28 15:28:09,658 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:28:09,658 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:28:09,658 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:28:09,658 - INFO - INFO : ################ Processing input 133 of 199 ################
+2026-02-28 15:28:09,666 - INFO - INFO : PROCESSING STRIKE ID : CIS000133
+2026-02-28 15:28:11,812 - INFO - INFO : PRICE IS : 56.64
+2026-02-28 15:28:11,813 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:28:11,814 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/16722/Dial-Professional-1797/Fit-Refill-Basics-Foam-Handwash-DIA16722/
+2026-02-28 15:28:11,815 - INFO - INFO : ################ Processing input 134 of 199 ################
+2026-02-28 15:28:11,815 - INFO - INFO : PROCESSING STRIKE ID : CIS000134
+2026-02-28 15:28:14,224 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:28:14,225 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:28:14,226 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:28:14,227 - INFO - INFO : ################ Processing input 135 of 199 ################
+2026-02-28 15:28:14,228 - INFO - INFO : PROCESSING STRIKE ID : CIS000135
+2026-02-28 15:28:16,849 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:28:16,851 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:28:16,851 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:28:16,852 - INFO - INFO : ################ Processing input 136 of 199 ################
+2026-02-28 15:28:16,853 - INFO - INFO : PROCESSING STRIKE ID : CIS000136
+2026-02-28 15:28:19,466 - INFO - INFO : PRICE IS : 51.84
+2026-02-28 15:28:19,466 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:28:19,466 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/PS610/Kantek-Inc-1857/Mobile-2shelf-Printerfax-Stand/
+2026-02-28 15:28:19,466 - INFO - INFO : ################ Processing input 137 of 199 ################
+2026-02-28 15:28:19,466 - INFO - INFO : PROCESSING STRIKE ID : CIS000137
+2026-02-28 15:28:22,067 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:28:22,067 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:28:22,067 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:28:22,067 - INFO - INFO : ################ Processing input 138 of 199 ################
+2026-02-28 15:28:22,067 - INFO - INFO : PROCESSING STRIKE ID : CIS000138
+2026-02-28 15:28:24,738 - INFO - INFO : PRICE IS : 9.00
+2026-02-28 15:28:24,772 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:28:24,799 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/10108/Numi-Tea-4384/Jasmine-Green-Tea-NUM10108/
+2026-02-28 15:28:24,800 - INFO - INFO : ################ Processing input 139 of 199 ################
+2026-02-28 15:28:24,801 - INFO - INFO : PROCESSING STRIKE ID : CIS000139
+2026-02-28 15:28:26,865 - INFO - INFO : PRICE IS : 82.35
+2026-02-28 15:28:26,866 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:28:26,866 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/19029/Dial-Professional-1797/Fit-Touchfree-Refill-Gel-Hand-Sanitizer-DIA19029/
+2026-02-28 15:28:26,867 - INFO - INFO : ################ Processing input 140 of 199 ################
+2026-02-28 15:28:26,867 - INFO - INFO : PROCESSING STRIKE ID : CIS000140
+2026-02-28 15:28:28,998 - INFO - INFO : PRICE IS : 52.14
+2026-02-28 15:28:29,013 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:28:29,015 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/410171/Papernet-6019/Heavenly-Soft-Standard-Multifold-Towel-1ply-4-X-95-White-250pack-32-Pac-410171-sod410171-SOD410171/
+2026-02-28 15:28:29,015 - INFO - INFO : ################ Processing input 141 of 199 ################
+2026-02-28 15:28:29,015 - INFO - INFO : PROCESSING STRIKE ID : CIS000141
+2026-02-28 15:28:30,964 - INFO - INFO : PRICE IS : 49.71
+2026-02-28 15:28:30,965 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:28:30,966 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/12010/Crews-Inc-1788/Mens-Split-Leather-Palm-Gloves-Gunn-Cut-Wing-Thumb-Large-Gray-Dozen-12010-crw12010l-Pg142-CRW12010L/
+2026-02-28 15:28:30,967 - INFO - INFO : ################ Processing input 142 of 199 ################
+2026-02-28 15:28:30,967 - INFO - INFO : PROCESSING STRIKE ID : CIS000142
+2026-02-28 15:28:33,340 - INFO - INFO : PRICE IS : 20.83
+2026-02-28 15:28:33,341 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:28:33,341 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/13285/Pilot-Corporation-1915/Erasable-Gel-Pen-PIL13285/
+2026-02-28 15:28:33,341 - INFO - INFO : ################ Processing input 143 of 199 ################
+2026-02-28 15:28:33,341 - INFO - INFO : PROCESSING STRIKE ID : CIS000143
+2026-02-28 15:28:35,348 - INFO - INFO : PRICE IS : 141.53
+2026-02-28 15:28:35,349 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:28:35,349 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/997904500/Planar-1143/24in-Pll2450mw-Black-Wide-Led--Monitor--Lcd-997904500-997904500/
+2026-02-28 15:28:35,350 - INFO - INFO : ################ Processing input 144 of 199 ################
+2026-02-28 15:28:35,351 - INFO - INFO : PROCESSING STRIKE ID : CIS000144
+2026-02-28 15:28:37,479 - INFO - INFO : PRICE IS : na
+2026-02-28 15:28:37,479 - INFO - INFO : STOCK IS : na
+2026-02-28 15:28:37,494 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:28:37,494 - INFO - INFO : ################ Processing input 145 of 199 ################
+2026-02-28 15:28:37,494 - INFO - INFO : PROCESSING STRIKE ID : CIS000145
+2026-02-28 15:28:39,664 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:28:39,666 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:28:39,666 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:28:39,667 - INFO - INFO : ################ Processing input 146 of 199 ################
+2026-02-28 15:28:39,668 - INFO - INFO : PROCESSING STRIKE ID : CIS000146
+2026-02-28 15:28:41,543 - INFO - INFO : PRICE IS : 48.91
+2026-02-28 15:28:41,543 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:28:41,543 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/34764/3m-4/Heavyduty-Bowl-Cleaner-32-Oz-Bottle-12carton-34764-mmm34764-MMM34764/
+2026-02-28 15:28:41,543 - INFO - INFO : ################ Processing input 147 of 199 ################
+2026-02-28 15:28:41,543 - INFO - INFO : PROCESSING STRIKE ID : CIS000147
+2026-02-28 15:28:43,569 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:28:43,569 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:28:43,569 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:28:43,569 - INFO - INFO : ################ Processing input 148 of 199 ################
+2026-02-28 15:28:43,569 - INFO - INFO : PROCESSING STRIKE ID : CIS000148
+2026-02-28 15:28:45,426 - INFO - INFO : PRICE IS : 99.96
+2026-02-28 15:28:45,428 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:28:45,428 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/300533/Bagcraft-5130/Foil-Singleserve-Bags-Unlabeled-Burger-6inch-X-075inch-X-65inch-Silver-1000carto-300533-bgc300533-BGC300533/
+2026-02-28 15:28:45,429 - INFO - INFO : ################ Processing input 149 of 199 ################
+2026-02-28 15:28:45,430 - INFO - INFO : PROCESSING STRIKE ID : CIS000149
+2026-02-28 15:28:47,726 - INFO - INFO : PRICE IS : 13.50
+2026-02-28 15:28:47,728 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:28:47,728 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/05289/Avery-Dennison-55/Postage-Meter-Labels-For-Personal-Post-Office-AVE05289/
+2026-02-28 15:28:47,728 - INFO - INFO : ################ Processing input 150 of 199 ################
+2026-02-28 15:28:47,728 - INFO - INFO : PROCESSING STRIKE ID : CIS000150
+2026-02-28 15:28:49,743 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:28:49,748 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:28:49,750 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:28:49,752 - INFO - INFO : ################ Processing input 151 of 199 ################
+2026-02-28 15:28:49,752 - INFO - INFO : PROCESSING STRIKE ID : CIS000151
+2026-02-28 15:28:52,055 - INFO - INFO : PRICE IS : na
+2026-02-28 15:28:52,057 - INFO - INFO : STOCK IS : na
+2026-02-28 15:28:52,058 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:28:52,059 - INFO - INFO : ################ Processing input 152 of 199 ################
+2026-02-28 15:28:52,059 - INFO - INFO : PROCESSING STRIKE ID : CIS000152
+2026-02-28 15:28:54,989 - INFO - INFO : PRICE IS : 22.81
+2026-02-28 15:28:54,991 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:28:54,991 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/27964/Kind-Snacks-4364/Nutssea-Salt-Variety-Pack-Minis-Snack-Bars-KND27964/
+2026-02-28 15:28:54,992 - INFO - INFO : ################ Processing input 153 of 199 ################
+2026-02-28 15:28:54,994 - INFO - INFO : PROCESSING STRIKE ID : CIS000153
+2026-02-28 15:28:57,416 - INFO - INFO : PRICE IS : 114.10
+2026-02-28 15:28:57,432 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:28:57,432 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/16J16/Dart-2487/Insulated-Styrofoam-Cup-DCC16J16/
+2026-02-28 15:28:57,432 - INFO - INFO : ################ Processing input 154 of 199 ################
+2026-02-28 15:28:57,432 - INFO - INFO : PROCESSING STRIKE ID : CIS000154
+2026-02-28 15:29:01,322 - INFO - INFO : PRICE IS : 22.04
+2026-02-28 15:29:01,325 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:29:01,326 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/70724/Verbatim-461/Wireless-Keyboard-And-Mouse/
+2026-02-28 15:29:01,328 - INFO - INFO : ################ Processing input 155 of 199 ################
+2026-02-28 15:29:01,328 - INFO - INFO : PROCESSING STRIKE ID : CIS000155
+2026-02-28 15:29:04,190 - INFO - INFO : PRICE IS : 13.87
+2026-02-28 15:29:04,190 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:29:04,190 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/CBMZT10B/Startech-422/100-Pack-10inch-Cable-Ties--Black-Extra-Large-Nylonplastic-Zip-Tie/
+2026-02-28 15:29:04,190 - INFO - INFO : ################ Processing input 156 of 199 ################
+2026-02-28 15:29:04,190 - INFO - INFO : PROCESSING STRIKE ID : CIS000156
+2026-02-28 15:29:06,648 - INFO - INFO : PRICE IS : 5.00
+2026-02-28 15:29:06,648 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:29:06,648 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/11843/Avery-Dennison-55/Ready-Index-Table-Of-Contents-Dividers-AVE11843/
+2026-02-28 15:29:06,648 - INFO - INFO : ################ Processing input 157 of 199 ################
+2026-02-28 15:29:06,648 - INFO - INFO : PROCESSING STRIKE ID : CIS000157
+2026-02-28 15:29:08,809 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:29:08,810 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:29:08,810 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:29:08,811 - INFO - INFO : ################ Processing input 158 of 199 ################
+2026-02-28 15:29:08,813 - INFO - INFO : PROCESSING STRIKE ID : CIS000158
+2026-02-28 15:29:10,550 - INFO - INFO : PRICE IS : na
+2026-02-28 15:29:10,550 - INFO - INFO : STOCK IS : na
+2026-02-28 15:29:10,550 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:29:10,550 - INFO - INFO : ################ Processing input 159 of 199 ################
+2026-02-28 15:29:10,550 - INFO - INFO : PROCESSING STRIKE ID : CIS000159
+2026-02-28 15:29:12,985 - INFO - INFO : PRICE IS : 20.94
+2026-02-28 15:29:12,986 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:29:12,987 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/37371/C2g-74/Fiber-Optic-Duplex-Patch-Cable/
+2026-02-28 15:29:12,987 - INFO - INFO : ################ Processing input 160 of 199 ################
+2026-02-28 15:29:12,989 - INFO - INFO : PROCESSING STRIKE ID : CIS000160
+2026-02-28 15:29:15,565 - INFO - INFO : PRICE IS : 31.12
+2026-02-28 15:29:15,570 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:29:15,570 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/45912/C-Line-1779/Stitched-Shop-Ticket-Holders-With-Black-Backing-CLI45912/
+2026-02-28 15:29:15,571 - INFO - INFO : ################ Processing input 161 of 199 ################
+2026-02-28 15:29:15,573 - INFO - INFO : PROCESSING STRIKE ID : CIS000161
+2026-02-28 15:29:19,333 - INFO - INFO : PRICE IS : 5.00
+2026-02-28 15:29:19,335 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:29:19,335 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/SM12/First-Aid-Only-1817/Liquid-Absorbent-Powder-FAOSM12/
+2026-02-28 15:29:19,336 - INFO - INFO : ################ Processing input 162 of 199 ################
+2026-02-28 15:29:19,336 - INFO - INFO : PROCESSING STRIKE ID : CIS000162
+2026-02-28 15:29:22,180 - INFO - INFO : PRICE IS : 56.36
+2026-02-28 15:29:22,182 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:29:22,183 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/09989/Kleenex-5904/Prof-Center-Pull-Towel-Dispenser-KCC09989/
+2026-02-28 15:29:22,184 - INFO - INFO : ################ Processing input 163 of 199 ################
+2026-02-28 15:29:22,184 - INFO - INFO : PROCESSING STRIKE ID : CIS000163
+2026-02-28 15:29:24,843 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:29:24,843 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:29:24,843 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:29:24,843 - INFO - INFO : ################ Processing input 164 of 199 ################
+2026-02-28 15:29:24,843 - INFO - INFO : PROCESSING STRIKE ID : CIS000164
+2026-02-28 15:29:26,882 - INFO - INFO : PRICE IS : na
+2026-02-28 15:29:26,882 - INFO - INFO : STOCK IS : na
+2026-02-28 15:29:26,882 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:29:26,882 - INFO - INFO : ################ Processing input 165 of 199 ################
+2026-02-28 15:29:26,882 - INFO - INFO : PROCESSING STRIKE ID : CIS000165
+2026-02-28 15:29:28,716 - INFO - INFO : PRICE IS : na
+2026-02-28 15:29:28,716 - INFO - INFO : STOCK IS : na
+2026-02-28 15:29:28,716 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:29:28,716 - INFO - INFO : ################ Processing input 166 of 199 ################
+2026-02-28 15:29:28,716 - INFO - INFO : PROCESSING STRIKE ID : CIS000166
+2026-02-28 15:29:30,618 - INFO - INFO : PRICE IS : 7.36
+2026-02-28 15:29:30,618 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:29:30,633 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/70126/Verbatim-461/Cddvd-Paper-Sleeves-With-Clear-Window--50pk-Box/
+2026-02-28 15:29:30,633 - INFO - INFO : ################ Processing input 167 of 199 ################
+2026-02-28 15:29:30,633 - INFO - INFO : PROCESSING STRIKE ID : CIS000167
+2026-02-28 15:29:32,327 - INFO - INFO : PRICE IS : na
+2026-02-28 15:29:32,328 - INFO - INFO : STOCK IS : na
+2026-02-28 15:29:32,328 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:29:32,329 - INFO - INFO : ################ Processing input 168 of 199 ################
+2026-02-28 15:29:32,330 - INFO - INFO : PROCESSING STRIKE ID : CIS000168
+2026-02-28 15:29:34,598 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:29:34,598 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:29:34,598 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:29:34,598 - INFO - INFO : ################ Processing input 169 of 199 ################
+2026-02-28 15:29:34,598 - INFO - INFO : PROCESSING STRIKE ID : CIS000169
+2026-02-28 15:29:36,788 - INFO - INFO : PRICE IS : 46.10
+2026-02-28 15:29:36,788 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:29:36,788 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/91592/Kleenex-5904/Dispenser-Refill-Pink-Foam-Cleanser-KCC91592/
+2026-02-28 15:29:36,788 - INFO - INFO : ################ Processing input 170 of 199 ################
+2026-02-28 15:29:36,788 - INFO - INFO : PROCESSING STRIKE ID : CIS000170
+2026-02-28 15:29:39,504 - INFO - INFO : PRICE IS : 135.99
+2026-02-28 15:29:39,507 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:29:39,507 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/TN439BK/Brother-71/Tn439bk-Toner-Cartridge-BRTTN439BK/
+2026-02-28 15:29:39,511 - INFO - INFO : ################ Processing input 171 of 199 ################
+2026-02-28 15:29:39,512 - INFO - INFO : PROCESSING STRIKE ID : CIS000171
+2026-02-28 15:29:41,468 - INFO - INFO : PRICE IS : na
+2026-02-28 15:29:41,468 - INFO - INFO : STOCK IS : na
+2026-02-28 15:29:41,468 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:29:41,468 - INFO - INFO : ################ Processing input 172 of 199 ################
+2026-02-28 15:29:41,468 - INFO - INFO : PROCESSING STRIKE ID : CIS000172
+2026-02-28 15:29:43,406 - INFO - INFO : PRICE IS : 13.43
+2026-02-28 15:29:43,406 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:29:43,415 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/13601A/Dymo-142/Fine-Point-Industrial-Marker/
+2026-02-28 15:29:43,417 - INFO - INFO : ################ Processing input 173 of 199 ################
+2026-02-28 15:29:43,417 - INFO - INFO : PROCESSING STRIKE ID : CIS000173
+2026-02-28 15:29:45,624 - INFO - INFO : PRICE IS : 58.61
+2026-02-28 15:29:45,624 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:29:45,624 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/5738201/Fellowes-166/Spectra-95-Laminator/
+2026-02-28 15:29:45,624 - INFO - INFO : ################ Processing input 174 of 199 ################
+2026-02-28 15:29:45,624 - INFO - INFO : PROCESSING STRIKE ID : CIS000174
+2026-02-28 15:29:47,768 - INFO - INFO : PRICE IS : 36.54
+2026-02-28 15:29:47,769 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:29:47,769 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/900248/Ajm-Packaging-4930/Zesty-Lemon-Super-Odor-Eliminator-BRI900248/
+2026-02-28 15:29:47,770 - INFO - INFO : ################ Processing input 175 of 199 ################
+2026-02-28 15:29:47,771 - INFO - INFO : PROCESSING STRIKE ID : CIS000175
+2026-02-28 15:29:49,884 - INFO - INFO : PRICE IS : 8.44
+2026-02-28 15:29:49,885 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:29:49,885 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/1000737/Sennheiser-1066/Eh-Dw-10-B-Ear-Hook/
+2026-02-28 15:29:49,886 - INFO - INFO : ################ Processing input 176 of 199 ################
+2026-02-28 15:29:49,887 - INFO - INFO : PROCESSING STRIKE ID : CIS000176
+2026-02-28 15:29:52,641 - INFO - INFO : PRICE IS : 36.53
+2026-02-28 15:29:52,641 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:29:52,641 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/44001/Dymo-142/Magnum-Marker-Black-12-Pack-44001/
+2026-02-28 15:29:52,641 - INFO - INFO : ################ Processing input 177 of 199 ################
+2026-02-28 15:29:52,641 - INFO - INFO : PROCESSING STRIKE ID : CIS000177
+2026-02-28 15:29:54,855 - INFO - INFO : PRICE IS : 27.90
+2026-02-28 15:29:54,855 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:29:54,855 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/97020/Procter-And-Gamble-1920/97020-PGC97020/
+2026-02-28 15:29:54,855 - INFO - INFO : ################ Processing input 178 of 199 ################
+2026-02-28 15:29:54,866 - INFO - INFO : PROCESSING STRIKE ID : CIS000178
+2026-02-28 15:29:57,857 - INFO - INFO : PRICE IS : 9.00
+2026-02-28 15:29:57,866 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:29:57,866 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/G121/First-Aid-Only-1817/Adhesive-Bandage-Fabric-1inch--50-Per-Box-FAOG121/
+2026-02-28 15:29:57,866 - INFO - INFO : ################ Processing input 179 of 199 ################
+2026-02-28 15:29:57,866 - INFO - INFO : PROCESSING STRIKE ID : CIS000179
+2026-02-28 15:29:59,766 - INFO - INFO : PRICE IS : 28.40
+2026-02-28 15:29:59,774 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:29:59,776 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/651311/Johnson-And-Johnson-1855/Hand-Soap-SJN651311/
+2026-02-28 15:29:59,779 - INFO - INFO : ################ Processing input 180 of 199 ################
+2026-02-28 15:29:59,779 - INFO - INFO : PROCESSING STRIKE ID : CIS000180
+2026-02-28 15:30:01,706 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:30:01,706 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:30:01,706 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:30:01,706 - INFO - INFO : ################ Processing input 181 of 199 ################
+2026-02-28 15:30:01,706 - INFO - INFO : PROCESSING STRIKE ID : CIS000181
+2026-02-28 15:30:04,534 - INFO - INFO : PRICE IS : 12.85
+2026-02-28 15:30:04,536 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:30:04,536 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/N062012KJ/Eaton-1191/Eaton-Tripp-Lite-Series-12port-1u-Rackmount-Unshielded-Blank-Keystonemultimedia-Patch-Panel-Rj45-N062012kj/
+2026-02-28 15:30:04,536 - INFO - INFO : ################ Processing input 182 of 199 ################
+2026-02-28 15:30:04,536 - INFO - INFO : PROCESSING STRIKE ID : CIS000182
+2026-02-28 15:30:06,382 - INFO - INFO : PRICE IS : 21.00
+2026-02-28 15:30:06,382 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:30:06,398 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/72127/Avery-Dennison-55/Slant-Dring-Heavyduty-View-Binder-AVE72127/
+2026-02-28 15:30:06,398 - INFO - INFO : ################ Processing input 183 of 199 ################
+2026-02-28 15:30:06,398 - INFO - INFO : PROCESSING STRIKE ID : CIS000183
+2026-02-28 15:30:09,492 - INFO - INFO : PRICE IS : 23.00
+2026-02-28 15:30:09,493 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:30:09,494 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/17850/Kind-Snacks-4364/Madagascar-Vanilla-Almond-KND17850/
+2026-02-28 15:30:09,495 - INFO - INFO : ################ Processing input 184 of 199 ################
+2026-02-28 15:30:09,496 - INFO - INFO : PROCESSING STRIKE ID : CIS000184
+2026-02-28 15:30:11,871 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:30:11,871 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:30:11,871 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:30:11,871 - INFO - INFO : ################ Processing input 185 of 199 ################
+2026-02-28 15:30:11,871 - INFO - INFO : PROCESSING STRIKE ID : CIS000185
+2026-02-28 15:30:13,771 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:30:13,773 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:30:13,774 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:30:13,775 - INFO - INFO : ################ Processing input 186 of 199 ################
+2026-02-28 15:30:13,775 - INFO - INFO : PROCESSING STRIKE ID : CIS000186
+2026-02-28 15:30:16,051 - INFO - INFO : PRICE IS : 7.00
+2026-02-28 15:30:16,052 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:30:16,053 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/66100/Eureka-1384/Replacement-Belt-For-Upright-Vacuum-Cleaner-Red-Style-2pack-66100-eur66100-EUR66100/
+2026-02-28 15:30:16,054 - INFO - INFO : ################ Processing input 187 of 199 ################
+2026-02-28 15:30:16,054 - INFO - INFO : PROCESSING STRIKE ID : CIS000187
+2026-02-28 15:30:18,475 - INFO - INFO : PRICE IS : 14.60
+2026-02-28 15:30:18,476 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:30:18,476 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/70000/Verbatim-461/16gb-Toughmax-Usb-Flash-Drive/
+2026-02-28 15:30:18,477 - INFO - INFO : ################ Processing input 188 of 199 ################
+2026-02-28 15:30:18,479 - INFO - INFO : PROCESSING STRIKE ID : CIS000188
+2026-02-28 15:30:23,464 - INFO - INFO : PRICE IS : 17.28
+2026-02-28 15:30:23,465 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:30:23,466 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/KSC21/Koss-Headphones-236/Ksc21-Ear-Clip-Headphones/
+2026-02-28 15:30:23,466 - INFO - INFO : ################ Processing input 189 of 199 ################
+2026-02-28 15:30:23,467 - INFO - INFO : PROCESSING STRIKE ID : CIS000189
+2026-02-28 15:30:26,263 - INFO - INFO : PRICE IS : 64.25
+2026-02-28 15:30:26,265 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:30:26,265 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/W300/Cascades-5228/Airlaid-Wipers-Medium-Weight-14-Fold-CSDW300/
+2026-02-28 15:30:26,266 - INFO - INFO : ################ Processing input 190 of 199 ################
+2026-02-28 15:30:26,267 - INFO - INFO : PROCESSING STRIKE ID : CIS000190
+2026-02-28 15:30:28,462 - INFO - INFO : PRICE IS : 32.26
+2026-02-28 15:30:28,465 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:30:28,466 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/29130/Charles-Leonard-1774/Dry-Erase-Pocket-LEO29130/
+2026-02-28 15:30:28,467 - INFO - INFO : ################ Processing input 191 of 199 ################
+2026-02-28 15:30:28,468 - INFO - INFO : PROCESSING STRIKE ID : CIS000191
+2026-02-28 15:30:30,521 - INFO - INFO : PRICE IS : 110.92
+2026-02-28 15:30:30,523 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:30:30,524 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/2MMJP/Dell-2537/Toner-Cartridge/
+2026-02-28 15:30:30,525 - INFO - INFO : ################ Processing input 192 of 199 ################
+2026-02-28 15:30:30,526 - INFO - INFO : PROCESSING STRIKE ID : CIS000192
+2026-02-28 15:30:32,446 - INFO - INFO : PRICE IS : 30.15
+2026-02-28 15:30:32,447 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:30:32,448 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/11386/Ergodyne-4276/Proflex-100-Economy-Back-Support-Brace/
+2026-02-28 15:30:32,448 - INFO - INFO : ################ Processing input 193 of 199 ################
+2026-02-28 15:30:32,449 - INFO - INFO : PROCESSING STRIKE ID : CIS000193
+2026-02-28 15:30:34,450 - INFO - INFO : PRICE IS : 30.15
+2026-02-28 15:30:34,451 - INFO - INFO : STOCK IS : In Stock 
+2026-02-28 15:30:34,451 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/11388/Ergodyne-4276/Proflex-100-Economy-Back-Support-Brace/
+2026-02-28 15:30:34,452 - INFO - INFO : ################ Processing input 194 of 199 ################
+2026-02-28 15:30:34,453 - INFO - INFO : PROCESSING STRIKE ID : CIS000194
+2026-02-28 15:30:36,495 - INFO - INFO : PRICE IS : na
+2026-02-28 15:30:36,496 - INFO - INFO : STOCK IS : na
+2026-02-28 15:30:36,496 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:30:36,496 - INFO - INFO : ################ Processing input 195 of 199 ################
+2026-02-28 15:30:36,496 - INFO - INFO : PROCESSING STRIKE ID : CIS000195
+2026-02-28 15:30:38,529 - INFO - INFO : PRICE IS : 17.49
+2026-02-28 15:30:38,530 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:30:38,531 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/92805/Sanford-Brands-2017/Scholar-Woodcase-Colored-Pencil-SAN92805/
+2026-02-28 15:30:38,531 - INFO - INFO : ################ Processing input 196 of 199 ################
+2026-02-28 15:30:38,532 - INFO - INFO : PROCESSING STRIKE ID : CIS000196
+2026-02-28 15:30:40,343 - INFO - INFO : PRICE IS : na
+2026-02-28 15:30:40,344 - INFO - INFO : STOCK IS : na
+2026-02-28 15:30:40,345 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:30:40,346 - INFO - INFO : ################ Processing input 197 of 199 ################
+2026-02-28 15:30:40,346 - INFO - INFO : PROCESSING STRIKE ID : CIS000197
+2026-02-28 15:30:42,494 - INFO - INFO : PRICE IS : 96.74
+2026-02-28 15:30:42,495 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:30:42,496 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/4781/Technaxx-6204/Technaxx-Beamer-Tx113-Lcd-Projector--169--White--800-X-480--Front--480p--40000-Hour-Normal-M-TAX4781/
+2026-02-28 15:30:42,496 - INFO - INFO : ################ Processing input 198 of 199 ################
+2026-02-28 15:30:42,496 - INFO - INFO : PROCESSING STRIKE ID : CIS000198
+2026-02-28 15:30:45,050 - INFO - INFO : PRICE IS : Call
+2026-02-28 15:30:45,051 - INFO - INFO : STOCK IS : DISCONTINUED
+2026-02-28 15:30:45,051 - INFO - INFO : PRODUCT URL IS : NOT FOUND
+2026-02-28 15:30:45,052 - INFO - INFO : ################ Processing input 199 of 199 ################
+2026-02-28 15:30:45,053 - INFO - INFO : PROCESSING STRIKE ID : CIS000199
+2026-02-28 15:30:47,146 - INFO - INFO : PRICE IS : 115.57
+2026-02-28 15:30:47,146 - INFO - INFO : STOCK IS : Out of stock
+2026-02-28 15:30:47,146 - INFO - INFO : PRODUCT URL IS : https://www.compsource.com/pn/4923/Technaxx-6204/Technaxx-Full-Hd-Birdcam-Tx165--300-Ms--8-Megapixel--Microsd--Night-Vision-4923-tax4923-TAX4923/
+2026-02-28 15:30:47,196 - INFO - INFO : ################ PROCESSING SUMMARY ################
+2026-02-28 15:30:47,196 - INFO - INFO : Total Inputs     : 199
+2026-02-28 15:30:47,196 - INFO - INFO : Total Output     : 0
+2026-02-28 15:30:47,196 - INFO - INFO : Total Errors     : 0
+2026-02-28 15:30:47,196 - INFO - INFO : Total Not Found  : 70
+2026-02-28 15:30:47,196 - INFO - INFO : Duration         : 0:12:08.794765
+2026-02-28 15:30:47,196 - INFO - INFO : ####################################################
+2026-02-28 15:30:47,196 - INFO - INFO : ENDING FUNCTION

@@ -1,0 +1,130 @@
+ID	MPN	PRICE	STOCK	Product URL
+CIS000006	99810	28.81	In Stock 	https://www.compsource.com/pn/99810/Verbatim-461/16gb-Usb-Flash-Drive--5pk--Blue/
+CIS000009	19987	18.70	Out of stock	https://www.compsource.com/pn/19987/Gamber-Johnson-3115/Passenger-Side-Wing-19987/
+CIS000010	16626	40.00	In Stock 	https://www.compsource.com/pn/16626/Dial-Professional-1797/Fit-Touchfree-Dispenser-DIA16626/
+CIS000012	21606	7.00	In Stock 	https://www.compsource.com/pn/21606/Saunders-1113/Recycled-Clipboard-SAU21606/
+CIS000013	199621	15.08	In Stock 	https://www.compsource.com/pn/199621/Maxell-266/B13-199621-Earset/
+CIS000015	07820	109.53	In Stock 	https://www.compsource.com/pn/07820/Itw-Pro-Brands-5277/Graffiti-And-Spray-Paint-Remover-ITW07820/
+CIS000016	121201	61.55	Out of stock	https://www.compsource.com/pn/121201/Tork-3232/Mtork-Towel-Roll-TRK121201/
+CIS000019	01701	5.00	Out of stock	https://www.compsource.com/pn/01701/Avery-Dennison-55/Side-Tab-Collated-Legal-Index-Dividers-AVE01701/
+CIS000021	71622	81.42	In Stock 	https://www.compsource.com/pn/71622/Lil-Drug-Store-1874/Store-Medicine-Dispenser-LIL71622/
+CIS000022	7576	27.42	Out of stock	https://www.compsource.com/pn/7576/Impact-3217/5gallon-Container-IMP7576EA/
+CIS000023	008710	42.14	In Stock 	https://www.compsource.com/pn/008710/PeetS-Coffee-5481/Caribou-Blend-Ground-Coffee-25-Oz-18carton-008710-ccf008710-CCF008710/
+CIS000025	PF220W1B	71.14	In Stock 	https://www.compsource.com/pn/PF220W1B/3m-4/Privacy-Filter/
+CIS000026	22835	21.01	Out of stock	https://www.compsource.com/pn/22835/Avery-Dennison-55/Durable-Waterresistant-Labels-AVE22835/
+CIS000027	501BL	110.96	In Stock 	https://www.compsource.com/pn/501BL/Unisan-1965/Super-Loop-Wet-Mop-Head-Cottonsynthetic-Fiber-5inch-Headband-Small-Size-Blue-501bl-bwk501bl-BWK501BL/
+CIS000028	90222	9.00	Out of stock	https://www.compsource.com/pn/90222/Tops-1963/Innovative-Steno-Project-Ruled-Notebook-TOP90222/
+CIS000029	54038	58.92	In Stock 	https://www.compsource.com/pn/54038/Kleenex-5904/Essential-Hard-Roll-Towels-KCC54038/
+CIS000032	H115	28.01	In Stock 	https://www.compsource.com/pn/H115/Cascades-5228/Select-Folded-Paper-Towels-Singlefold-1ply-9-X-945-Natural-Brown-250pac-h115-csdh115-CSDH115/
+CIS000037	61503	54.62	Out of stock	https://www.compsource.com/pn/61503/Avery-Dennison-55/Surface-Safe-Id-Labels-AVE61503/
+CIS000038	70240	17.61	Out of stock	https://www.compsource.com/pn/70240/Verbatim-461/Bluetooth-Multitrac-Led-Tablet-Mouse/
+CIS000039	W511	101.18	In Stock 	https://www.compsource.com/pn/W511/Cascades-5228/Tuffjob-S500-High-Performance-Wipers-925-X-125-White-176box-10-Boxcarto-w511-csdw511-CSDW511/
+CIS000040	16740	5.00	Out of stock	https://www.compsource.com/pn/16740/Avery-Dennison-55/Clear-View-Plastic-Dividers-AVE16740/
+CIS000041	026530	59.42	In Stock 	https://www.compsource.com/pn/026530/New-England-Coffee-5229/Hazelnut-Crème-NCF026530/
+CIS000043	ART20005	8.00	Out of stock	https://www.compsource.com/pn/ART20005/Artistic-Products-Llc-1752/Punched-Metal-Pencil-Cup-AOPART20005/
+CIS000044	504915	49.57	In Stock 	https://www.compsource.com/pn/504915/PeetS-Coffee-5481/House-Blend-PEE504915/
+CIS000045	17930	24.70	In Stock 	https://www.compsource.com/pn/17930/Kind-Snacks-4364/Maple-Glazed-Pecansea-Salt-Nutspice-Bars-KND17930/
+CIS000046	21620	50.61	In Stock 	https://www.compsource.com/pn/21620/Procter-And-Gamble-1920/360degree-Dusters-Refill-PGC21620CT/
+CIS000048	14481	10.00	In Stock 	https://www.compsource.com/pn/14481/Ansell-4907/Health-Nemesis-Safety-Glasses-ANS14481/
+CIS000049	22609	10.38	Out of stock	https://www.compsource.com/pn/22609/Ansell-4907/Health-Nemesis-Safety-Glasses-ANS22609/
+CIS000050	VC20	18.47	In Stock 	https://www.compsource.com/pn/VC20/Koss-Headphones-236/Vc20-Headsetheadphone-Volume-Controller/
+CIS000051	400WY	43.27	In Stock 	https://www.compsource.com/pn/400WY/Morcon-5223/400wy-Morsoft-Hardwound-Ynotch-Towel-MOR400WY/
+CIS000052	11293	8.00	Out of stock	https://www.compsource.com/pn/11293/Avery-Dennison-55/Pocket-Divider-AVE11293/
+CIS000054	40226	49.93	In Stock 	https://www.compsource.com/pn/40226/Ansell-4907/G40-Multipurpose-Work-Gloves-ANS40226/
+CIS000056	305690	137.65	In Stock 	https://www.compsource.com/pn/305690/Johnson-And-Johnson-1855/Concentrated-Deep-Reach-Fogger-15-Oz-Aerosol-Spray-3pack-12-Packscarton-305690-sjn305690-SJN305690/
+CIS000057	34155	4.00	In Stock 	https://www.compsource.com/pn/34155/Kleenex-5904/Kimwipes-Delicate-Task-Wipers-KCC34155/
+CIS000058	33930	2.00	Out of stock	https://www.compsource.com/pn/33930/C-Line-1779/Twopocket-Heavyweight-Poly-Portfolio-Folder-With-Threehole-Punch-Assorted-Primary-Colors--1-Folder-color-May-Vary-CLI33930/
+CIS000063	14433	20.23	Out of stock	https://www.compsource.com/pn/14433/Avery-Dennison-55/Avery-Big-Tab-Printable-Label-Dividers-Easy-Peel-Labels-8-Tabs-AVE14433/
+CIS000064	12EL	79.95	In Stock 	https://www.compsource.com/pn/12EL/Dart-2487/Cappuccino-Dome-Sipper-Lids-Fits-12-Oz-Hot-Cups-Plastic-White-1000carton-12el-dcc12el-DCC12EL/
+CIS000065	8707002	61.29	In Stock 	https://www.compsource.com/pn/8707002/Fellowes-166/Antifatigue-Wellness-Mat/
+CIS000068	33951	19.42	Out of stock	https://www.compsource.com/pn/33951/Unibal-6213/207-Retractable-Gel-UBC33951/
+CIS000069	LS851-10G	23.33	Out of stock	https://www.compsource.com/pn/LS85110G/3m-4/Selfsealing-Laminating-Pouch-Ls85110g/
+CIS000072	77290	1248.00	Out of stock	https://www.compsource.com/pn/77290/Da-Lite-1189/Dalite-Model-C-Series-Projection-Screen--Wall-Or-Ceiling-Mounted-Manual-Screen-For-Large-Rooms--1/
+CIS000073	91371	82.66	In Stock 	https://www.compsource.com/pn/91371/Kleenex-5904/Waterless-Cleaning-Wipes-KCC91371CT/
+CIS000076	10240	9.00	In Stock 	https://www.compsource.com/pn/10240/Numi-Tea-4384/Orange-Spice-White-Tea-NUM10240/
+CIS000077	15020	33.90	Out of stock	https://www.compsource.com/pn/15020/Dial-Professional-1797/Total-All-Purpose-Bath-And-Kitchen-Cleanser-DIA15020CT/
+CIS000079	09551	45.46	In Stock 	https://www.compsource.com/pn/09551/Kleenex-5904/Jrt-Unit-Bathroom-Tissue-Dispenser-KCC09551/
+CIS000080	7714001	56.24	Out of stock	https://www.compsource.com/pn/7714001/Fellowes-166/Smoothmove-Shipping-Case/
+CIS000081	80595	51.70	In Stock 	https://www.compsource.com/pn/80595/Kleenex-5904/Jumbo-Roll-Dispenser-KCC80596/
+CIS000082	55440	92.15	In Stock 	https://www.compsource.com/pn/55440/3m-4/Easy-Shine-Applicator-Reusable-Pouches-MMM55440/
+CIS000083	AH190	23.60	In Stock 	https://www.compsource.com/pn/AH190/Kantek-Inc-1857/Acrylic-Cfold-Dispenser/
+CIS000084	6992	26.99	Out of stock	https://www.compsource.com/pn/6992/Monoprice-5418/Monoprice-Cat5e-24awg-Stp-Ethernet-Network-Patch-Cable-100ft-Gray--100-Ft-Category-5e-Network-Cabl/
+CIS000085	17704	55.83	Out of stock	https://www.compsource.com/pn/17704/Ergodyne-4276/Proflex-9002-Certified-Fullfinger-Antivibration-Gloves-EGO17704/
+CIS000086	98206	26.82	Out of stock	https://www.compsource.com/pn/98206/Avery-Dennison-55/Permanent-Marker-AVE98206/
+CIS000087	026480	59.23	In Stock 	https://www.compsource.com/pn/026480/New-England-Coffee-5229/Coffee-Portion-Packs-Eye-Opener-Blend-25-Oz-Pack-24box-026480-ncf026480-Pg428-NCF026480/
+CIS000088	P569-006	11.94	In Stock 	https://www.compsource.com/pn/P569006/Eaton-1191/P569006-High-Speed-Hdmi-Cable-With-Ethernet-P569006/
+CIS000089	33950	19.42	Out of stock	https://www.compsource.com/pn/33950/Unibal-6213/207-Retractable-Gel-UBC33950/
+CIS000091	MS2000	163.48	In Stock 	https://www.compsource.com/pn/MS2000/Boardwalk-2517/Threeply-General-Use-Face-Mask-Polypropylene-One-Size-Fits-Most-Blue-50box-ms2000-bwkms2000-BWKMS2000/
+CIS000093	N050	51.36	In Stock 	https://www.compsource.com/pn/N050/Cascades-5228/Select-Dinner-Napkins-1ply-16-X-15-White-250pack-12carton-n050-csdn050-CSDN050/
+CIS000095	40523	17.53	Out of stock	https://www.compsource.com/pn/40523/Pendaflex-4749/Glow-File-Folder-PFX40523/
+CIS000096	ART20009	25.00	Out of stock	https://www.compsource.com/pn/ART20009/Artistic-Products-Llc-1752/Punched-Metal-File-Sorter-AOPART20009/
+CIS000097	61410	11.00	Out of stock	https://www.compsource.com/pn/61410/Lee-Products-Company-1871/Tippi-Micro-Gel-Grips-LEE61410/
+CIS000100	PET20	112.23	Out of stock	https://www.compsource.com/pn/PET20/Boardwalk-2517/Clear-Plastic-Pet-Cups-20-Oz-50sleeve-20-Sleevescarton-pet20-bwkpet20-BWKPET20/
+CIS000101	77106	12.12	In Stock 	https://www.compsource.com/pn/77106/Charles-Leonard-1774/6inch-Open-Center-Protractor-LEO77106/
+CIS000102	62138	73.09	Out of stock	https://www.compsource.com/pn/62138/C-Line-1779/Nonglare-Vinyl-Project-Folder-CLI62138/
+CIS000104	195-6	26.47	In Stock 	https://www.compsource.com/pn/1956/3m-4/Box-Lock-Dispenser-Packaging-Tape-MMM1956/
+CIS000106	319250	59.40	In Stock 	https://www.compsource.com/pn/319250/Johnson-And-Johnson-1855/Lemon-Enhancing-Polish-Wipes-SJN336297/
+CIS000107	18629	22.69	Manufacturer Drop Ship	https://www.compsource.com/pn/18629/Premier-Mounts-1012/Gamberjohnson-Faceplate-Federal-Signal-Pathfind/
+CIS000108	15001A	25.37	Manufacturer Drop Ship	https://www.compsource.com/pn/15001A/Dymo-142/Dymo-Sh-King-Marker-Black-Box-Tril-12-Markers-Pe-15001a/
+CIS000109	11846	8.00	Out of stock	https://www.compsource.com/pn/11846/Avery-Dennison-55/Ready-Index-131-Tab-Dividers-AVE11846/
+CIS000110	20215	22.16	Out of stock	https://www.compsource.com/pn/20215/Tops-1963/Legal-Ruled-Writing-Pad-TOP20215/
+CIS000111	70236	25.55	Out of stock	https://www.compsource.com/pn/70236/Verbatim-461/Verbatim-Usbc-Mini-Optical-Travel-Mousered--Optical--Cable--Red--Usb-Type-C-70236/
+CIS000112	10109	38.98	In Stock 	https://www.compsource.com/pn/10109/Extreme-Networks-164/Standard-Power-Cord/
+CIS000113	22565	21.76	Out of stock	https://www.compsource.com/pn/22565/Avery-Dennison-55/Sure-Feed-Glossy-White-Square-Labels-AVE22565/
+CIS000114	6812	154.21	Out of stock	https://www.compsource.com/pn/6812/Comelit-6240/Comelit-Desk-Base-For-Maxi-Monitor--3inch-Height-X-41inch-Width-X-43inch-Depth--Desk--Plastic-Steel--T/
+CIS000115	47044	107.60	In Stock 	https://www.compsource.com/pn/47044/Kleenex-5904/L20-Towels-Popup-Box-4ply-91-X-168-Unscented-White-88box-10-Boxesca-47044-kcc47044-KCC47044/
+CIS000116	20612	102.44	In Stock 	https://www.compsource.com/pn/20612/Sterno-5835/Ethanol-Gel-Chafing-Fuel-Can-170-G-72carton-20612-ste20612-STE20612/
+CIS000117	01221	10.86	Out of stock	https://www.compsource.com/pn/01221/Method-Products-Inc.-2297/Antibacterial-Toilet-Cleaner-MTH01221/
+CIS000118	67921	7.00	Out of stock	https://www.compsource.com/pn/67921/Smead-Manufacturing-1945/Ets-Colorcoded-Yearly-Labels-SMD67921/
+CIS000119	31451	25.97	Out of stock	https://www.compsource.com/pn/31451/Pilot-Corporation-1915/Gel-Pen-PIL31451/
+CIS000120	24514	13.00	Out of stock	https://www.compsource.com/pn/24514/Ergodyne-4276/Glowear-8249z-Hivis-Surveyors-Vest-EGO24514/
+CIS000123	5816	17.43	Out of stock	https://www.compsource.com/pn/5816/Avery-Dennison-55/Trueblock-Shipping-Labels-AVE5816/
+CIS000124	1401	59.15	Out of stock	https://www.compsource.com/pn/1401/Gen-4747/Cocktail-Napkins-1ply-9-X-9-Black-4000carton-1401-gen1401-GEN1401/
+CIS000126	224	11.96	In Stock 	https://www.compsource.com/pn/224/Arrow-Fastners-3416/5050-14in-Plier-Staples/
+CIS000127	29612	85.97	In Stock 	https://www.compsource.com/pn/29612/3m-4/3m-Tb-Quat-Disinfectant-29612-Mmm29612-MMM29612/
+CIS000130	B040	62.49	In Stock 	https://www.compsource.com/pn/B040/Cascades-5228/2ply-Bathroom-Tissue-Roll-CSDB040/
+CIS000133	16722	56.64	In Stock 	https://www.compsource.com/pn/16722/Dial-Professional-1797/Fit-Refill-Basics-Foam-Handwash-DIA16722/
+CIS000136	PS610	51.84	In Stock 	https://www.compsource.com/pn/PS610/Kantek-Inc-1857/Mobile-2shelf-Printerfax-Stand/
+CIS000138	10108	9.00	In Stock 	https://www.compsource.com/pn/10108/Numi-Tea-4384/Jasmine-Green-Tea-NUM10108/
+CIS000139	19029	82.35	In Stock 	https://www.compsource.com/pn/19029/Dial-Professional-1797/Fit-Touchfree-Refill-Gel-Hand-Sanitizer-DIA19029/
+CIS000140	410171	52.14	In Stock 	https://www.compsource.com/pn/410171/Papernet-6019/Heavenly-Soft-Standard-Multifold-Towel-1ply-4-X-95-White-250pack-32-Pac-410171-sod410171-SOD410171/
+CIS000141	12010	49.71	In Stock 	https://www.compsource.com/pn/12010/Crews-Inc-1788/Mens-Split-Leather-Palm-Gloves-Gunn-Cut-Wing-Thumb-Large-Gray-Dozen-12010-crw12010l-Pg142-CRW12010L/
+CIS000142	13285	20.83	Out of stock	https://www.compsource.com/pn/13285/Pilot-Corporation-1915/Erasable-Gel-Pen-PIL13285/
+CIS000143	997-9045-00	141.53	In Stock 	https://www.compsource.com/pn/997904500/Planar-1143/24in-Pll2450mw-Black-Wide-Led--Monitor--Lcd-997904500-997904500/
+CIS000146	34764	48.91	In Stock 	https://www.compsource.com/pn/34764/3m-4/Heavyduty-Bowl-Cleaner-32-Oz-Bottle-12carton-34764-mmm34764-MMM34764/
+CIS000148	300533	99.96	In Stock 	https://www.compsource.com/pn/300533/Bagcraft-5130/Foil-Singleserve-Bags-Unlabeled-Burger-6inch-X-075inch-X-65inch-Silver-1000carto-300533-bgc300533-BGC300533/
+CIS000149	05289	13.50	Out of stock	https://www.compsource.com/pn/05289/Avery-Dennison-55/Postage-Meter-Labels-For-Personal-Post-Office-AVE05289/
+CIS000152	27964	22.81	In Stock 	https://www.compsource.com/pn/27964/Kind-Snacks-4364/Nutssea-Salt-Variety-Pack-Minis-Snack-Bars-KND27964/
+CIS000153	16J16	114.10	In Stock 	https://www.compsource.com/pn/16J16/Dart-2487/Insulated-Styrofoam-Cup-DCC16J16/
+CIS000154	70724	22.04	In Stock 	https://www.compsource.com/pn/70724/Verbatim-461/Wireless-Keyboard-And-Mouse/
+CIS000155	CBMZT10B	13.87	In Stock 	https://www.compsource.com/pn/CBMZT10B/Startech-422/100-Pack-10inch-Cable-Ties--Black-Extra-Large-Nylonplastic-Zip-Tie/
+CIS000156	11843	5.00	Out of stock	https://www.compsource.com/pn/11843/Avery-Dennison-55/Ready-Index-Table-Of-Contents-Dividers-AVE11843/
+CIS000159	37371	20.94	Out of stock	https://www.compsource.com/pn/37371/C2g-74/Fiber-Optic-Duplex-Patch-Cable/
+CIS000160	45912	31.12	Out of stock	https://www.compsource.com/pn/45912/C-Line-1779/Stitched-Shop-Ticket-Holders-With-Black-Backing-CLI45912/
+CIS000161	SM12	5.00	In Stock 	https://www.compsource.com/pn/SM12/First-Aid-Only-1817/Liquid-Absorbent-Powder-FAOSM12/
+CIS000162	09989	56.36	In Stock 	https://www.compsource.com/pn/09989/Kleenex-5904/Prof-Center-Pull-Towel-Dispenser-KCC09989/
+CIS000166	70126	7.36	In Stock 	https://www.compsource.com/pn/70126/Verbatim-461/Cddvd-Paper-Sleeves-With-Clear-Window--50pk-Box/
+CIS000169	91592	46.10	Out of stock	https://www.compsource.com/pn/91592/Kleenex-5904/Dispenser-Refill-Pink-Foam-Cleanser-KCC91592/
+CIS000170	TN439BK	135.99	In Stock 	https://www.compsource.com/pn/TN439BK/Brother-71/Tn439bk-Toner-Cartridge-BRTTN439BK/
+CIS000172	13601A	13.43	Out of stock	https://www.compsource.com/pn/13601A/Dymo-142/Fine-Point-Industrial-Marker/
+CIS000173	5738201	58.61	In Stock 	https://www.compsource.com/pn/5738201/Fellowes-166/Spectra-95-Laminator/
+CIS000174	900248	36.54	Out of stock	https://www.compsource.com/pn/900248/Ajm-Packaging-4930/Zesty-Lemon-Super-Odor-Eliminator-BRI900248/
+CIS000175	1000737	8.44	Out of stock	https://www.compsource.com/pn/1000737/Sennheiser-1066/Eh-Dw-10-B-Ear-Hook/
+CIS000176	44001	36.53	Out of stock	https://www.compsource.com/pn/44001/Dymo-142/Magnum-Marker-Black-12-Pack-44001/
+CIS000177	97020	27.90	In Stock 	https://www.compsource.com/pn/97020/Procter-And-Gamble-1920/97020-PGC97020/
+CIS000178	G121	9.00	In Stock 	https://www.compsource.com/pn/G121/First-Aid-Only-1817/Adhesive-Bandage-Fabric-1inch--50-Per-Box-FAOG121/
+CIS000179	651311	28.40	In Stock 	https://www.compsource.com/pn/651311/Johnson-And-Johnson-1855/Hand-Soap-SJN651311/
+CIS000181	N062-012-KJ	12.85	In Stock 	https://www.compsource.com/pn/N062012KJ/Eaton-1191/Eaton-Tripp-Lite-Series-12port-1u-Rackmount-Unshielded-Blank-Keystonemultimedia-Patch-Panel-Rj45-N062012kj/
+CIS000182	72127	21.00	Out of stock	https://www.compsource.com/pn/72127/Avery-Dennison-55/Slant-Dring-Heavyduty-View-Binder-AVE72127/
+CIS000183	17850	23.00	In Stock 	https://www.compsource.com/pn/17850/Kind-Snacks-4364/Madagascar-Vanilla-Almond-KND17850/
+CIS000186	66100	7.00	In Stock 	https://www.compsource.com/pn/66100/Eureka-1384/Replacement-Belt-For-Upright-Vacuum-Cleaner-Red-Style-2pack-66100-eur66100-EUR66100/
+CIS000187	70000	14.60	In Stock 	https://www.compsource.com/pn/70000/Verbatim-461/16gb-Toughmax-Usb-Flash-Drive/
+CIS000188	KSC21	17.28	In Stock 	https://www.compsource.com/pn/KSC21/Koss-Headphones-236/Ksc21-Ear-Clip-Headphones/
+CIS000189	W300	64.25	In Stock 	https://www.compsource.com/pn/W300/Cascades-5228/Airlaid-Wipers-Medium-Weight-14-Fold-CSDW300/
+CIS000190	29130	32.26	In Stock 	https://www.compsource.com/pn/29130/Charles-Leonard-1774/Dry-Erase-Pocket-LEO29130/
+CIS000191	2MMJP	110.92	Out of stock	https://www.compsource.com/pn/2MMJP/Dell-2537/Toner-Cartridge/
+CIS000192	11386	30.15	In Stock 	https://www.compsource.com/pn/11386/Ergodyne-4276/Proflex-100-Economy-Back-Support-Brace/
+CIS000193	11388	30.15	In Stock 	https://www.compsource.com/pn/11388/Ergodyne-4276/Proflex-100-Economy-Back-Support-Brace/
+CIS000195	92805	17.49	Out of stock	https://www.compsource.com/pn/92805/Sanford-Brands-2017/Scholar-Woodcase-Colored-Pencil-SAN92805/
+CIS000197	4781	96.74	Out of stock	https://www.compsource.com/pn/4781/Technaxx-6204/Technaxx-Beamer-Tx113-Lcd-Projector--169--White--800-X-480--Front--480p--40000-Hour-Normal-M-TAX4781/
+CIS000199	4923	115.57	Out of stock	https://www.compsource.com/pn/4923/Technaxx-6204/Technaxx-Full-Hd-Birdcam-Tx165--300-Ms--8-Megapixel--Microsd--Night-Vision-4923-tax4923-TAX4923/
